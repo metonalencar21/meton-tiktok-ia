@@ -7,11 +7,13 @@ Cada entrada precisa de um MP4 real e evidências da inspeção visual.
 """
 import argparse
 from datetime import datetime, timedelta
+import hashlib
 import json
 from pathlib import Path
 import re
 import subprocess
 import sys
+import tempfile
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -25,6 +27,13 @@ class GateError(Exception):
 
 def assert_true(condition,reason):
     if not condition: raise GateError(reason)
+
+def sha256_file(path):
+    digest=hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda:handle.read(1024*1024),b""):
+            digest.update(block)
+    return digest.hexdigest()
 
 def safe_repo_file(rel):
     assert_true(isinstance(rel,str) and rel.strip() and not rel.startswith("/"),
@@ -95,7 +104,7 @@ def check_manifest(doc, technical=True, now=None):
     assert_true(isinstance(doc,dict),"Manifesto deve ser objeto JSON")
     assert_true(doc.get("profile")=="@metonalencar","Perfil TikTok diferente do autorizado")
     assert_true(doc.get("timezone")=="America/Fortaleza","Fuso de publicação incorreto")
-    assert_true(doc.get("quality_gate_version")==1,"Versão de validação não reconhecida")
+    assert_true(doc.get("quality_gate_version")==2,"Versão de validação não reconhecida")
     now=now or datetime.now(TZ)
     approval=doc.get("approval")
     assert_true(isinstance(approval,dict),"Evidência de aprovação explícita ausente")
@@ -154,9 +163,21 @@ def check_manifest(doc, technical=True, now=None):
         preview=safe_repo_file(review.get("contact_sheet"))
         assert_true(preview.suffix.lower() in (".jpg",".jpeg",".png") and preview.stat().st_size>6000,
                     f"{v_id}: evidência visual ausente/pequena")
+        preview_hash=review.get("contact_sheet_sha256")
+        assert_true(isinstance(preview_hash,str) and
+                    bool(re.fullmatch(r"[0-9a-f]{64}",preview_hash)),
+                    f"{v_id}: checksum da evidência visual ausente")
+        assert_true(sha256_file(preview)==preview_hash,
+                    f"{v_id}: folha de contato mudou após a revisão")
         movie=safe_repo_file(entry.get("file"))
         assert_true(movie.suffix.lower()==".mp4" and movie.stat().st_size>100000,
                     f"{v_id}: mídia MP4 ausente/pequena")
+        movie_hash=entry.get("sha256")
+        assert_true(isinstance(movie_hash,str) and
+                    bool(re.fullmatch(r"[0-9a-f]{64}",movie_hash)),
+                    f"{v_id}: checksum do MP4 ausente")
+        assert_true(sha256_file(movie)==movie_hash,
+                    f"{v_id}: MP4 mudou depois da aprovação")
         assert_true("/pilotos/" not in str(movie),
                     f"{v_id}: um piloto de demonstração não pode virar postagem sem nova produção")
         if technical:
@@ -166,7 +187,7 @@ def check_manifest(doc, technical=True, now=None):
 
 def self_test():
     good={"profile":"@metonalencar","timezone":"America/Fortaleza",
-          "quality_gate_version":1,"videos":[]}
+          "quality_gate_version":2,"videos":[]}
     try:check_manifest(good,technical=False)
     except GateError:pass
     else:raise AssertionError("Manifesto vazio passou indevidamente")
@@ -175,7 +196,7 @@ def self_test():
     else:raise AssertionError("Caminho fora do repositório aceito")
     now=datetime(2026,11,28,9,0,tzinfo=TZ)
     expired={"profile":"@metonalencar","timezone":"America/Fortaleza",
-             "quality_gate_version":1,"approval":{"user_approved":True,
+             "quality_gate_version":2,"approval":{"user_approved":True,
              "scope":"four_complete_hybrid_videos",
              "approved_at":"2026-11-28T08:00:00-03:00"},"videos":[
              {"id":f"video-{i}","topic":f"Tema original {i}",
@@ -184,7 +205,38 @@ def self_test():
     try:check_manifest(expired,technical=False,now=now)
     except GateError:pass
     else:raise AssertionError("Datas vencidas foram aceitas")
-    print("SELF-TEST: gate bloqueia falta de aprovação, datas vencidas e caminhos indevidos")
+    review_keys=("character_fidelity","meaningful_motion","scene_diversity",
+                 "spoken_audio_quality","subtitle_legibility","storytelling")
+    with tempfile.TemporaryDirectory(dir=ROOT) as temp_dir:
+        temp=Path(temp_dir)
+        videos=[]
+        for i in range(4):
+            movie=temp/f"video-{i}.mp4"
+            preview=temp/f"video-{i}.jpg"
+            movie.write_bytes(bytes([i])*100001)
+            preview.write_bytes(bytes([i+10])*6001)
+            review={key:"pass" for key in review_keys}
+            review.update({"evidence_notes":
+                "Evidência audiovisual detalhada e suficiente para o teste automático.",
+                "contact_sheet":preview.relative_to(ROOT).as_posix(),
+                "contact_sheet_sha256":sha256_file(preview)})
+            videos.append({"id":f"video-{i}","topic":f"Tema original {i}",
+                "publication_date":f"2026-12-{i+1:02d}T10:00",
+                "generative_ai_label":True,"auto_publish":True,
+                "visual_method":"HYBRID CGI 2.5D + ANIMATED TOPIC-SPECIFIC UI",
+                "file":movie.relative_to(ROOT).as_posix(),"sha256":sha256_file(movie),
+                "visual_review":review})
+        approved={"profile":"@metonalencar","timezone":"America/Fortaleza",
+                  "quality_gate_version":2,"approval":{"user_approved":True,
+                  "scope":"four_complete_hybrid_videos",
+                  "approved_at":"2026-11-28T08:00:00-03:00"},"videos":videos}
+        assert check_manifest(approved,technical=False,now=now)==[]
+        with (ROOT/videos[0]["file"]).open("ab") as handle:
+            handle.write(b"altered-content")
+        try:check_manifest(approved,technical=False,now=now)
+        except GateError:pass
+        else:raise AssertionError("MP4 alterado após aprovação foi aceito")
+    print("SELF-TEST: aprovação íntegra passa; falta de aprovação, datas vencidas e alterações são bloqueadas")
 
 def main():
     ap=argparse.ArgumentParser()
