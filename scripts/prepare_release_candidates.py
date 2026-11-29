@@ -6,6 +6,7 @@ catálogo registra aprovação explícita do usuário e revisão audiovisual com
 """
 import argparse
 from datetime import datetime, timedelta
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -27,6 +28,13 @@ class ApprovalError(Exception):
 
 def require(condition,message):
     if not condition:raise ApprovalError(message)
+
+def sha256_file(path):
+    digest=hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda:handle.read(1024*1024),b""):
+            digest.update(block)
+    return digest.hexdigest()
 
 def validate_approval(catalog):
     require(catalog.get("profile")=="@metonalencar","Perfil divergente")
@@ -110,12 +118,14 @@ def promote(catalog,dates,dry_run=False):
           "generative_ai_label":True,"auto_publish":True,
           "visual_method":"HYBRID CGI 2.5D + ANIMATED TOPIC-SPECIFIC UI",
           "file":movie.relative_to(ROOT).as_posix(),
+          "sha256":sha256_file(movie),
           "visual_review":{**{key:"pass" for key in PASS_KEYS},
             "evidence_notes":review["evidence_notes"],
-            "contact_sheet":sheet.relative_to(ROOT).as_posix()}
+            "contact_sheet":sheet.relative_to(ROOT).as_posix(),
+            "contact_sheet_sha256":sha256_file(sheet)}
         })
     document={"profile":"@metonalencar","timezone":"America/Fortaleza",
-              "quality_gate_version":1,"source_catalog":CATALOG.relative_to(ROOT).as_posix(),
+              "quality_gate_version":2,"source_catalog":CATALOG.relative_to(ROOT).as_posix(),
               "approval":catalog["approval"],"videos":entries}
     MANIFEST.write_text(json.dumps(document,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     return {"status":"promoted_not_scheduled","manifest":MANIFEST.relative_to(ROOT).as_posix(),
