@@ -7,6 +7,7 @@ on:
     paths:
       - 'scripts/validate_release_gate.py'
       - 'scripts/prepare_release_candidates.py'
+      - 'scripts/validate_metricool_handoff.py'
       - 'public/release-candidates/**'
       - '.github/workflows/validar-liberacao.yml'
 
@@ -23,6 +24,7 @@ jobs:
         run: |
           python scripts/validate_release_gate.py --self-test
           python scripts/prepare_release_candidates.py --self-test
+          python scripts/validate_metricool_handoff.py --self-test
       - name: Instalar FFmpeg para examinar MP4s
         if: hashFiles('public/release-candidates/semana-atual.json') != ''
         run: |
@@ -33,6 +35,11 @@ jobs:
         run: |
           if [ -f public/release-candidates/semana-atual.json ]; then
             python scripts/validate_release_gate.py
+            if [ -f public/release-candidates/metricool-handoff.json ]; then
+              python scripts/validate_metricool_handoff.py
+            else
+              echo "::notice::Gate técnico passou, mas o handoff Metricool ainda não existe. Nada foi agendado."
+            fi
           else
             echo "::notice::Sem 4 vídeos novos aprovados. A rotina automática do TikTok permanece desativada."
             echo '## Nao liberado: sem candidatos novos' >> "$GITHUB_STEP_SUMMARY"
