@@ -159,14 +159,26 @@ def cell_backup(im,kind,local,dt,t):
     txt(d,(47,593),"SUAS FOTOS SÃO ÚNICAS",21,YELLOW)
     txt(d,(47,644),"FAÇA UMA CÓPIA",22,CYAN)
 
-def picture(t,lens,bounds,master,theme,scenes,render,art_by_kind=None):
+def picture(t,lens,bounds,master,theme,scenes,render,art_by_kind=None,
+            presenter_support=None):
     import math
     idx=next((k for k in range(len(lens)) if bounds[k]<=t<bounds[k+1]),len(lens)-1)
     _,title,sub,spoken,kind=scenes[idx]
     local=t-bounds[idx];dt=lens[idx]
     art_by_kind=art_by_kind or {}
     is_presenter=kind in art_by_kind
-    image=base.background(t,is_presenter,art_by_kind.get(kind,master))
+    if is_presenter:
+        presenter_support=presenter_support or (master,master)
+        primary=art_by_kind[kind]
+        middle=(presenter_support[1] if kind in ("revoke","protect") else
+                presenter_support[0])
+        sequence=(primary,middle,primary)
+        beat=min(2,int((local/max(.1,dt))*3))
+        art=sequence[beat]
+    else:
+        beat=0
+        art=master
+    image=base.background(t,is_presenter,art)
     if not is_presenter:
         image=Image.blend(image,Image.new("RGB",(W,H),NAVY),.65)
     d=ImageDraw.Draw(image)
@@ -185,6 +197,9 @@ def picture(t,lens,bounds,master,theme,scenes,render,art_by_kind=None):
         txt(d,(48,582),title[:28],24,YELLOW)
         txt(d,(48,636),sub[:40],18,CYAN)
         base.action_pulse(d,477,696,t,GREEN if kind=="cta" else PINK)
+        action=("SITUAÇÃO","DEMONSTRAÇÃO","PRÓXIMO PASSO")[beat]
+        rr(d,(314,515,515,554),12,(8,18,44),CYAN if beat==2 else PINK,2)
+        txt(d,(326,526),action,13)
     else:
         render(image,kind,local,dt,t)
     d=ImageDraw.Draw(image)
@@ -203,6 +218,9 @@ def generate(theme):
     show=specs.get("renderer") or (cell_perms if theme=="permissoes" else cell_backup)
     art_by_kind={kind:base.img_source(base.ASSET/name)
                  for kind,name in specs.get("art_by_kind",{}).items()}
+    presenter_support=(
+        base.img_source(base.ASSET/"personagem-resolucao.jpg"),
+        base.img_source(base.ASSET/"personagem-bloqueio.jpg"))
     with tempfile.TemporaryDirectory() as td:
         tmp=Path(td)
         audios=[]
@@ -232,7 +250,8 @@ def generate(theme):
         proc=subprocess.Popen(cmd,stdin=subprocess.PIPE)
         try:
             for n in range(math.ceil(total*FPS)):
-                proc.stdin.write(picture(n/FPS,durations,bounds,master,theme,scenes,show,art_by_kind).tobytes())
+                proc.stdin.write(picture(n/FPS,durations,bounds,master,theme,scenes,
+                                         show,art_by_kind,presenter_support).tobytes())
         except BrokenPipeError as exc:raise RuntimeError("Erro FFmpeg "+theme) from exc
         finally:proc.stdin.close()
         if proc.wait()!=0:raise RuntimeError("Falha na renderização "+theme)
@@ -245,7 +264,9 @@ def generate(theme):
           "visual_style":"HÍBRIDO CGI + CELULAR ANIMADO",
           "duration_s":round(float(stats["format"]["duration"]),1),"scene_count":len(scenes),
           "narration":"pt-BR-FranciscaNeural","approved":False,"published":False,
-          "scheduled":False,"status":"review_only"}
+          "scheduled":False,"status":"review_only",
+          "presenter_keyframes_per_scene":3,
+          "note":"Cortes entre keyframes CGI 2.5D; sem rig articulado ou lip-sync."}
         (base.OUT/(specs["slug"]+".json")).write_text(json.dumps(info,ensure_ascii=False,indent=2)+"\n")
         print("HIBRIDO_OK",theme,info,flush=True)
 
