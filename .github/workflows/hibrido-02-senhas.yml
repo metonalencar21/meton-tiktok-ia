@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: hibrido-senhas-piloto
+  group: hibridos-cgi-main
   cancel-in-progress: false
 jobs:
   produzir:
