@@ -14,5 +14,6 @@
   "published": false,
   "scheduled": false,
   "status": "review_only",
-  "note": "Personagem usa imagem CGI animada em 2.5D. Não há atuação 3D com sincronização labial."
+  "presenter_keyframes_per_scene": 3,
+  "note": "Personagem usa cortes entre keyframes CGI 2.5D. Não há atuação 3D com sincronização labial."
 }
