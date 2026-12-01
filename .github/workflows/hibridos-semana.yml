@@ -1,0 +1,93 @@
+name: Renderizar os 4 híbridos em série
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/hibrido_01_pix.py'
+      - 'scripts/hibrido_02_senhas.py'
+      - 'scripts/hibrido_03_04.py'
+      - '.github/workflows/hibridos-semana.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hibridos-semana-main
+  cancel-in-progress: false
+
+jobs:
+  produzir-quatro-sem-publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar ferramentas gratuitas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python -m pip install --disable-pip-version-check Pillow numpy edge-tts
+      - name: Compilar motores
+        run: |
+          python -m py_compile scripts/hibrido_01_pix.py scripts/hibrido_02_senhas.py scripts/hibrido_03_04.py
+          test -s public/assets/personagem-mestre.jpg
+          test -s public/assets/personagem-senhas.jpg
+          test -s public/assets/personagem-permissoes.jpg
+          test -s public/assets/personagem-backup.jpg
+      - name: Renderizar quatro episódios sequencialmente
+        run: |
+          python scripts/hibrido_01_pix.py
+          python scripts/hibrido_02_senhas.py
+          python scripts/hibrido_03_04.py
+      - name: Capturar quadros e validar arquivos reais
+        run: |
+          set -euo pipefail
+          for spec in 'hibrido_01_pix_urgente:hibrido_01_preview' 'hibrido_02_senhas_diferentes:hibrido_02_senhas_preview' 'hibrido_03_permissoes_celular:hibrido_03_preview' 'hibrido_04_backup_fotos:hibrido_04_preview'
+          do
+            movie="${spec%%:*}"
+            preview="${spec##*:}"
+            ffmpeg -y -loglevel error -i "public/pilotos/${movie}.mp4" -vf 'fps=1/5,scale=180:320:flags=lanczos,tile=5x4:padding=3:margin=3' -frames:v 1 -q:v 4 "public/pilotos/${preview}.jpg"
+            test -s "public/pilotos/${preview}.jpg"
+            ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of compact=p=0:nk=1 "public/pilotos/${movie}.mp4" |
+              grep -E '^h264\\|720\\|1280\\|30/1$'
+            ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1:nk=1 "public/pilotos/${movie}.mp4" | grep -x aac
+          done
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          metas=sorted(Path('public/pilotos').glob('hibrido_0*.json'))
+          assert len(metas)==4, metas
+          for path in metas:
+              data=json.loads(path.read_text())
+              assert data['approved'] is False
+              assert data['scheduled'] is False
+              assert data['published'] is False
+              assert data.get('presenter_keyframes_per_scene')==3
+          print('QUATRO_HIBRIDOS_VALIDOS_E_NAO_PUBLICADOS')
+          PY
+      - name: Gravar os quatro pilotos em um único commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/pilotos/hibrido_0*.mp4 public/pilotos/hibrido_0*.json public/pilotos/hibrido_0*preview.jpg public/pilotos/hibrido_02_senhas_preview.jpg
+          if ! git diff --cached --quiet; then
+            git commit -m 'TikTok IA: quatro híbridos revisados [skip ci]'
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              sleep $((attempt * 3))
+            done
+            echo 'Falha ao persistir os pilotos após cinco tentativas.' >&2
+            exit 1
+          fi
+      - name: Manter gate de publicação fechado
+        run: |
+          echo '## Pilotos renderizados, não publicados' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Os arquivos continuam approved=false, scheduled=false e published=false.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Aprovação visual explícita e gate de release continuam obrigatórios.' >> "$GITHUB_STEP_SUMMARY"
