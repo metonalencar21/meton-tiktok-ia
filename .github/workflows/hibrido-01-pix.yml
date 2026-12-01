@@ -10,7 +10,9 @@ on:
       - '.github/workflows/hibrido-01-pix.yml'
 permissions: {contents: write}
 concurrency:
-  group: hibrido-01-pix
+  # Os três renderizadores gravam MP4s na mesma branch; executar em série
+  # evita rejeição de push quando dois pilotos terminam juntos.
+  group: hibridos-cgi-main
   cancel-in-progress: false
 jobs:
   gerar:
