@@ -1,15 +1,10 @@
 name: Renderizar episódio híbrido 02 — Senhas
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/hibrido_02_senhas.py'
-      - '.github/workflows/hibrido-02-senhas.yml'
 permissions:
   contents: write
 concurrency:
-  group: hibridos-cgi-main
+  group: hibrido-senhas-manual
   cancel-in-progress: false
 jobs:
   produzir:
