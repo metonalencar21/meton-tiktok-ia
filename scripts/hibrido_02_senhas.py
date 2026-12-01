@@ -218,14 +218,24 @@ def show_frame(global_t,part_durations,cutoffs,master,senha):
     headline,tag,detail,spoken,kind=STORY[idx]
     local=global_t-cutoffs[idx];dt=part_durations[idx]
     character_scenes={
-      "hook":senha,
-      "leak":img_source(ASSET/"personagem-bloqueio.jpg"),
-      "manager":senha,
-      "recap":master,
-      "cta":img_source(ASSET/"personagem-resolucao.jpg"),
+      # Três keyframes CGI por fala: não deixa a apresentadora presa em uma
+      # única fotografia com zoom. Continua sendo 2.5D, sem alegar rig/lip-sync.
+      "hook":(senha,master,senha),
+      "leak":(img_source(ASSET/"personagem-bloqueio.jpg"),senha,
+              img_source(ASSET/"personagem-bloqueio.jpg")),
+      "manager":(senha,master,senha),
+      "recap":(master,senha,img_source(ASSET/"personagem-resolucao.jpg")),
+      "cta":(img_source(ASSET/"personagem-resolucao.jpg"),master,
+             img_source(ASSET/"personagem-resolucao.jpg")),
     }
     hero=kind in character_scenes
-    src=character_scenes.get(kind,senha)
+    if hero:
+        sequence=character_scenes[kind]
+        beat=min(len(sequence)-1,int((local/max(.1,dt))*len(sequence)))
+        src=sequence[beat]
+    else:
+        beat=0
+        src=senha
     im=background(global_t,hero,src)
     if not hero:
        # Soft neon particles moving across a genuine CGI scene for hybrid aesthetics.
@@ -247,12 +257,16 @@ def show_frame(global_t,part_durations,cutoffs,master,senha):
         txt(d,(50,588),tag[:28],24,YELLOW)
         txt(d,(50,638),detail[:38],18,CYAN)
         action_pulse(d,474,694,global_t,GREEN if kind=="cta" else PINK)
+        # A sobreposição também muda a ação a cada 1/3 da fala.
+        action=("ALERTA RECEBIDO","CONFIRA NO CELULAR","AÇÃO SEGURA")[beat]
+        rr(d,(297,516,513,554),12,(9,18,45),CYAN if beat==2 else PINK,2)
+        txt(d,(309,526),action,13,WHITE)
     else:
         cell_demo(im,kind,local,dt,global_t)
     d=ImageDraw.Draw(im)
     draw_caption(d,spoken,local,dt)
     rr(d,(22,851,518,909),15,(10,13,33),(57,221,226),2)
-    phrase="SENHA ÚNICA = MAIS SEGURANÇA" if idx<8 else "SALVE  •  COMPARTILHE  •  SIGA"
+    phrase="UMA SENHA DIFERENTE POR CONTA" if idx<8 else "SALVE  •  COMPARTILHE  •  SIGA"
     txt(d,(34,867),phrase,17,WHITE)
     rr(d,(24,927,516,936),4,(59,65,108))
     rr(d,(24,927,24+int(492*min(1,global_t/cutoffs[-1])),936),4,PINK)
@@ -310,7 +324,8 @@ def main():
               "source_assets":["public/assets/personagem-mestre.jpg","public/assets/personagem-senhas.jpg"],
               "approved":False,"published":False,"scheduled":False,
               "status":"review_only",
-              "note":"Personagem usa imagem CGI animada em 2.5D. Não há atuação 3D com sincronização labial."}
+              "presenter_keyframes_per_scene":3,
+              "note":"Personagem usa cortes entre keyframes CGI 2.5D. Não há atuação 3D com sincronização labial."}
         (OUT/"hibrido_02_senhas_diferentes.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2)+"\n")
         print("HIBRIDO_SENHAS_OK",meta,"bytes",target.stat().st_size,flush=True)
 if __name__=="__main__":main()
