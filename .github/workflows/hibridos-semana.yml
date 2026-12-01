@@ -73,19 +73,25 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add public/pilotos/hibrido_0*.mp4 public/pilotos/hibrido_0*.json public/pilotos/hibrido_0*preview.jpg public/pilotos/hibrido_02_senhas_preview.jpg
-          if ! git diff --cached --quiet; then
+          # O runner é descartável. Reposiciona somente seu HEAD na ponta
+          # remota e mantém os MP4s recém-renderizados no working tree. Assim
+          # arquivos binários não entram em rebase e não geram conflito.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add public/pilotos/hibrido_0*.mp4 public/pilotos/hibrido_0*.json public/pilotos/hibrido_0*preview.jpg public/pilotos/hibrido_02_senhas_preview.jpg
+            if git diff --cached --quiet; then
+              echo 'Arquivos remotos já correspondem ao render validado.'
+              exit 0
+            fi
             git commit -m 'TikTok IA: quatro híbridos revisados [skip ci]'
-            for attempt in 1 2 3 4 5; do
-              git pull --rebase origin main
-              if git push origin HEAD:main; then
-                exit 0
-              fi
-              sleep $((attempt * 3))
-            done
-            echo 'Falha ao persistir os pilotos após cinco tentativas.' >&2
-            exit 1
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep $((attempt * 3))
+          done
+          echo 'Falha ao persistir os pilotos após cinco tentativas.' >&2
+          exit 1
       - name: Manter gate de publicação fechado
         run: |
           echo '## Pilotos renderizados, não publicados' >> "$GITHUB_STEP_SUMMARY"
