@@ -9,5 +9,7 @@
   "approved": false,
   "published": false,
   "scheduled": false,
-  "status": "review_only"
+  "status": "review_only",
+  "presenter_keyframes_per_scene": 3,
+  "note": "Cortes entre keyframes CGI 2.5D; sem rig articulado ou lip-sync."
 }
