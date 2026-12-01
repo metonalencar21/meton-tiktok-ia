@@ -1,18 +1,9 @@
 name: Renderizar episódio híbrido 01 — Pix
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/hibrido_01_pix.py'
-      - 'scripts/hibrido_02_senhas.py'
-      - 'scripts/hibrido_03_04.py'
-      - '.github/workflows/hibrido-01-pix.yml'
 permissions: {contents: write}
 concurrency:
-  # Os três renderizadores gravam MP4s na mesma branch; executar em série
-  # evita rejeição de push quando dois pilotos terminam juntos.
-  group: hibridos-cgi-main
+  group: hibrido-01-pix-manual
   cancel-in-progress: false
 jobs:
   gerar:
