@@ -1,15 +1,9 @@
 name: Renderizar episódios híbridos 03 e 04 — Permissões e Backup
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/hibrido_03_04.py'
-      - 'scripts/hibrido_02_senhas.py'
-      - '.github/workflows/hibridos-03-04.yml'
 permissions: {contents: write}
 concurrency:
-  group: hibridos-cgi-main
+  group: hibridos-03-04-manual
   cancel-in-progress: false
 jobs:
   produzir:
