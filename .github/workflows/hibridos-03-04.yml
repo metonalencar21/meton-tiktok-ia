@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/hibrido_03_04.py'
+      - 'scripts/hibrido_02_senhas.py'
       - '.github/workflows/hibridos-03-04.yml'
 permissions: {contents: write}
 concurrency:
