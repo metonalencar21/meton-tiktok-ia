@@ -9,7 +9,7 @@ on:
       - '.github/workflows/hibridos-03-04.yml'
 permissions: {contents: write}
 concurrency:
-  group: hibridos-03-04-pilotos
+  group: hibridos-cgi-main
   cancel-in-progress: false
 jobs:
   produzir:
