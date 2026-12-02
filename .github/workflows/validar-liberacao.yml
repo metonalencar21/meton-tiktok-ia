@@ -8,6 +8,7 @@ on:
       - 'scripts/validate_release_gate.py'
       - 'scripts/prepare_release_candidates.py'
       - 'scripts/validate_metricool_handoff.py'
+      - 'scripts/plan_hybrid_week.py'
       - 'public/release-candidates/**'
       - '.github/workflows/validar-liberacao.yml'
 
@@ -25,6 +26,7 @@ jobs:
           python scripts/validate_release_gate.py --self-test
           python scripts/prepare_release_candidates.py --self-test
           python scripts/validate_metricool_handoff.py --self-test
+          python scripts/plan_hybrid_week.py --self-test
       - name: Instalar FFmpeg para examinar MP4s
         if: hashFiles('public/release-candidates/semana-atual.json') != ''
         run: |
