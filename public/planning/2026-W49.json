@@ -1,0 +1,559 @@
+{
+  "week": "2026-W49",
+  "profile": "@metonalencar",
+  "timezone": "America/Fortaleza",
+  "status": "planning_only_not_rendered",
+  "topic_bank_total": 24,
+  "used_legacy_topics": 12,
+  "remaining_after_plan": 8,
+  "episodes": [
+    {
+      "id": "2026-W49-voz-falsa",
+      "source_topic_id": "voz-falsa",
+      "title": "Cuidado com a voz clonada",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Cuidado com a voz clonada",
+          "narration": "Uma voz parecida com a de um familiar já não basta como confirmação.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "ÁUDIO PODE SER SINTÉTICO",
+          "narration": "Ferramentas de inteligência artificial podem imitar características de voz com gravações disponíveis.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "ÁUDIO PODE SER SINTÉTICO",
+          "narration": "Por isso, uma mensagem de áudio ou ligação surpreendente não deve ser a única prova de identidade, especialmente quando envolve dinheiro.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "CONFIRME POR OUTRO CANAL",
+          "narration": "Ao receber um pedido inesperado, ligue para um número conhecido ou converse pessoalmente.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "CONFIRME POR OUTRO CANAL",
+          "narration": "Evite usar contatos enviados na própria mensagem suspeita. A confirmação independente dificulta golpes que imitam familiares ou colegas.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "COMBINE UMA VERIFICAÇÃO",
+          "narration": "Famílias podem combinar um procedimento simples para pedidos urgentes, como retornar uma ligação ao número já salvo.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "COMBINE UMA VERIFICAÇÃO",
+          "narration": "Evite depender de uma única pergunta que poderia ser descoberta nas redes sociais. O importante é confirmar fora da conversa original.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "LINKS E TRANSFERÊNCIAS",
+          "narration": "Não transfira dinheiro por pressão nem forneça códigos de segurança.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "LINKS E TRANSFERÊNCIAS",
+          "narration": "Se a mensagem vier com link, abra o aplicativo oficial para verificar. Informe outros familiares caso identifique uma tentativa de fraude.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Salve para lembrar que até um áudio convincente merece confirmação.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W49-privacidade-fotos",
+      "source_topic_id": "privacidade-fotos",
+      "title": "Suas fotos revelam mais do que parecem",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Suas fotos revelam mais do que parecem",
+          "narration": "Uma foto comum pode mostrar informações que você não queria divulgar.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "OBSERVE O FUNDO",
+          "narration": "Antes de publicar, olhe o que aparece atrás da pessoa ou objeto principal.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "OBSERVE O FUNDO",
+          "narration": "Endereços, placas, documentos e telas de computador podem revelar detalhes pessoais. Um pequeno corte na imagem pode evitar exposição desnecessária.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "LOCALIZAÇÃO NO ARQUIVO",
+          "narration": "Algumas fotos guardam metadados, como a localização onde foram feitas.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "LOCALIZAÇÃO NO ARQUIVO",
+          "narration": "Plataformas tratam esses dados de maneiras diferentes. Para compartilhar arquivos originais, revise as configurações de localização e privacidade.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "ATENÇÃO A DOCUMENTOS",
+          "narration": "Evite publicar imagens que mostrem números de documentos, cartões, comprovantes ou dados de outras pessoas.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "ATENÇÃO A DOCUMENTOS",
+          "narration": "Mesmo que uma informação pareça pequena, ela pode ser combinada com outros dados disponíveis na internet.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "PENSE EM QUEM VERÁ",
+          "narration": "Antes de enviar uma foto a um grupo, considere se ela pode ser encaminhada para outras pessoas.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "PENSE EM QUEM VERÁ",
+          "narration": "Use controles de audiência quando possível, mas não dependa apenas deles. Compartilhe o mínimo necessário.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Faça uma revisão rápida antes da sua próxima publicação.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W49-aplicativos-falsos",
+      "source_topic_id": "aplicativos-falsos",
+      "title": "App falso: quatro pistas",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "App falso: quatro pistas",
+          "narration": "Um aplicativo aparentemente útil pode ser uma imitação perigosa.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "CONFIRA O DESENVOLVEDOR",
+          "narration": "Veja quem publica o aplicativo e compare com o site oficial da empresa.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "CONFIRA O DESENVOLVEDOR",
+          "narration": "Nomes e ícones semelhantes podem confundir até usuários experientes. Evite instalar programas recebidos apenas por links de mensagens.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "AVALIAÇÕES NÃO BASTAM",
+          "narration": "Uma boa nota ou milhares de downloads não garante segurança absoluta.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "AVALIAÇÕES NÃO BASTAM",
+          "narration": "Leia comentários recentes, confira atualizações e compare as funcionalidades prometidas com a descrição do serviço verdadeiro.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "PERMISSÕES ESTRANHAS",
+          "narration": "Se um aplicativo simples pedir acesso excessivo a mensagens, contatos ou recursos de acessibilidade, pare e avalie.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "PERMISSÕES ESTRANHAS",
+          "narration": "Algumas funções legítimas exigem permissões específicas, mas é importante entender por que foram solicitadas.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "BAIXE DE FONTE CONFIÁVEL",
+          "narration": "Dê preferência a lojas oficiais e mantenha o sistema atualizado.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "BAIXE DE FONTE CONFIÁVEL",
+          "narration": "Se instalar algo suspeito, remova o aplicativo, revise permissões e verifique se houve alteração de senhas ou dados.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Compartilhe para ajudar mais pessoas a identificar aplicativos suspeitos.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W49-organizacao-arquivos",
+      "source_topic_id": "organizacao-arquivos",
+      "title": "Pare de perder documentos no celular",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Pare de perder documentos no celular",
+          "narration": "Encontrar um documento pode ser fácil com uma regra simples.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "UMA PASTA POR ASSUNTO",
+          "narration": "Separe documentos por temas claros, como trabalho, estudos, finanças e pessoal.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "UMA PASTA POR ASSUNTO",
+          "narration": "Evite criar dezenas de pastas sem necessidade. Uma organização simples aumenta a chance de você conseguir mantê-la no dia a dia.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "NOMES QUE AJUDAM",
+          "narration": "Use títulos com data e assunto, como ano, mês e tipo de comprovante.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "NOMES QUE AJUDAM",
+          "narration": "Evite nomes genéricos como documento final três. Arquivos bem nomeados ficam mais fáceis de localizar pela busca do aparelho.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "CONFIRA O BACKUP",
+          "narration": "Se esses documentos são importantes, faça cópias de segurança e saiba onde recuperá-las.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "CONFIRA O BACKUP",
+          "narration": "Antes de enviar arquivos sensíveis para a nuvem, revise a segurança da conta e as permissões de compartilhamento.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "REVISÃO CURTA",
+          "narration": "Separe alguns minutos por semana para mover downloads importantes às pastas corretas e eliminar duplicatas conferidas.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "REVISÃO CURTA",
+          "narration": "O hábito constante costuma funcionar melhor do que uma limpeza enorme a cada seis meses.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Salve esta organização simples e teste por sete dias.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    }
+  ]
+}
