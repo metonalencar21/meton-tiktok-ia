@@ -225,6 +225,7 @@ def frame(global_t, durations, bounds, episode):
     duration = durations[index]
     beat = min(2, int(local / max(.1, duration) * 3))
     kind = scene["visual_beats"][beat]
+    topic_id = episode["source_topic_id"]
     presenter = kind.startswith("presenter")
     if presenter:
         image = choose_presenter(episode["source_topic_id"], beat).copy()
@@ -268,9 +269,22 @@ def frame(global_t, durations, bounds, episode):
     elif kind in ("security_result",):
         account_ui(draw, global_t, True)
     elif kind in ("phone_demonstration",):
-        call_ui(draw, global_t, False)
+        # Keep generic plan beats tied to the episode. A call screen belongs
+        # only to voice-cloning stories; reusing it elsewhere is a visual
+        # continuity error that a codec-only gate cannot detect.
+        if topic_id == "voz-falsa":
+            call_ui(draw, global_t, False)
+        elif topic_id == "aplicativos-falsos":
+            account_ui(draw, global_t, False)
+        else:
+            gallery_ui(draw, global_t, False)
     elif kind in ("phone_confirmation",):
-        call_ui(draw, global_t, True)
+        if topic_id == "voz-falsa":
+            call_ui(draw, global_t, True)
+        elif topic_id == "aplicativos-falsos":
+            account_ui(draw, global_t, True)
+        else:
+            gallery_ui(draw, global_t, True)
     elif kind in ("phone_settings",):
         account_ui(draw, global_t, False)
     else:
