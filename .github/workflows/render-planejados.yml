@@ -1,0 +1,90 @@
+name: Renderizar 4 pautas híbridas planejadas
+
+on:
+  workflow_dispatch:
+    inputs:
+      plan:
+        description: Plano JSON dentro do repositório
+        required: true
+        default: public/planning/2026-W49.json
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/render_planned_hybrids.py'
+      - 'public/planning/2026-W49.json'
+      - '.github/workflows/render-planejados.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-planejados
+  cancel-in-progress: false
+
+jobs:
+  renderizar-sem-publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar ferramentas gratuitas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python -m pip install --disable-pip-version-check Pillow numpy edge-tts
+      - name: Compilar e conferir plano
+        env:
+          PLAN: ${{ inputs.plan || 'public/planning/2026-W49.json' }}
+        run: |
+          python -m py_compile scripts/render_planned_hybrids.py
+          python -m json.tool "$PLAN" >/dev/null
+          test -s public/assets/personagem-mestre.jpg
+      - name: Renderizar quatro vídeos de revisão
+        env:
+          PLAN: ${{ inputs.plan || 'public/planning/2026-W49.json' }}
+        run: python scripts/render_planned_hybrids.py --plan "$PLAN"
+      - name: Extrair folhas de contato e validar
+        run: |
+          set -euo pipefail
+          folder=public/planned-videos/2026-W49
+          count=0
+          for movie in "$folder"/*.mp4; do
+            slug=$(basename "$movie" .mp4)
+            ffmpeg -y -loglevel error -i "$movie" -vf 'fps=1/6,scale=180:320:flags=lanczos,tile=5x4:padding=3:margin=3' -frames:v 1 -q:v 4 "$folder/$slug-preview.jpg"
+            test -s "$folder/$slug-preview.jpg"
+            ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of compact=p=0:nk=1 "$movie" | grep -E '^h264\|720\|1280\|30/1$'
+            ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1:nk=1 "$movie" | grep -x aac
+            count=$((count + 1))
+          done
+          test "$count" -eq 4
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('public/planned-videos/2026-W49/catalog.json')
+          d=json.loads(p.read_text())
+          assert len(d['videos'])==4
+          assert d['approved'] is False and d['scheduled'] is False and d['published'] is False
+          assert all(v['scene_count']==10 and v['visual_beats']==30 for v in d['videos'])
+          print('QUATRO_PLANEJADOS_VALIDOS_NAO_PUBLICADOS')
+          PY
+      - name: Gravar mídias de revisão em um único commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add public/planned-videos/2026-W49
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'TikTok IA: quatro híbridos W49 para revisão [skip ci]'
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 3))
+          done
+          exit 1
+      - name: Confirmar limite
+        run: |
+          echo '## Render de revisão, não publicação' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Os quatro vídeos permanecem fora de release-candidates e sem aprovação.' >> "$GITHUB_STEP_SUMMARY"
