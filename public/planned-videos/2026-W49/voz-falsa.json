@@ -1,0 +1,16 @@
+{
+  "id": "2026-W49-voz-falsa",
+  "source_topic_id": "voz-falsa",
+  "title": "Cuidado com a voz clonada",
+  "file": "public/planned-videos/2026-W49/voz-falsa.mp4",
+  "duration_s": 68.0,
+  "scene_count": 10,
+  "visual_beats": 30,
+  "format": "720x1280 H264 AAC 30fps",
+  "visual_style": "HYBRID CGI KEYFRAMES + TOPIC-SPECIFIC ANIMATED UI",
+  "narration": "pt-BR-FranciscaNeural",
+  "approved": false,
+  "scheduled": false,
+  "published": false,
+  "note": "CGI 2.5D sem rig articulado ou lip-sync; revisão visual obrigatória."
+}
