@@ -193,6 +193,146 @@ def call_ui(draw, t, confirmed=False):
     text(draw, (x + 52, y + 466), label, 16)
 
 
+def app_store_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "LOJA E FONTE OFICIAL", 19)
+    rr(draw, (x + 35, y + 112, x + width - 35, y + 238), 18,
+       (31, 38, 76), CYAN, 2)
+    rr(draw, (x + 53, y + 133, x + 137, y + 217), 18,
+       GREEN if safe else PINK)
+    text(draw, (x + 82, y + 157), "✓" if safe else "?", 39, NAVY)
+    text(draw, (x + 160, y + 135), "DESENVOLVEDOR", 15)
+    text(draw, (x + 160, y + 171),
+         "VERIFICADO" if safe else "CONFIRA O NOME", 16,
+         GREEN if safe else YELLOW)
+    stars = 5 if safe else 3 + int(t * 1.4) % 3
+    for i in range(5):
+        text(draw, (x + 52 + i * 55, y + 286), "★", 30,
+             YELLOW if i < stars else (74, 82, 121))
+    rr(draw, (x + 35, y + 352, x + width - 35, y + 418), 15,
+       (29, 47, 79), GREEN if safe else RED, 3)
+    text(draw, (x + 58, y + 371),
+         "SITE OFICIAL CONFIRMADO" if safe else "NOME PARECIDO NÃO BASTA",
+         15, WHITE)
+    pulse(draw, x + width - 72, y + 474, t, GREEN if safe else RED)
+
+
+def metadata_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "DADOS DA FOTO", 21)
+    rr(draw, (x + 35, y + 112, x + 175, y + 286), 16,
+       (82, 143, 211), WHITE, 2)
+    draw.ellipse((x + 126, y + 132, x + 151, y + 157), fill=YELLOW)
+    draw.polygon(((x + 47, y + 269), (x + 90, y + 196),
+                  (x + 124, y + 237), (x + 163, y + 176),
+                  (x + 166, y + 276)), fill=(30, 86, 96))
+    rows = (("LOCALIZAÇÃO", "DESATIVADA" if safe else "ATIVA"),
+            ("DATA", "REVISADA"), ("MODELO", "OCULTADO" if safe else "VISÍVEL"))
+    for i, (label, value) in enumerate(rows):
+        yy = y + 125 + i * 94
+        rr(draw, (x + 198, yy, x + width - 32, yy + 70), 13,
+           (31, 38, 76), (77, 98, 151), 2)
+        text(draw, (x + 214, yy + 10), label, 13, CYAN)
+        text(draw, (x + 214, yy + 37), value, 15,
+             GREEN if safe else YELLOW)
+    rr(draw, (x + 35, y + 442, x + width - 35, y + 510), 17,
+       (25, 79, 98), GREEN if safe else RED, 3)
+    text(draw, (x + 58, y + 463),
+         "METADADOS REVISADOS" if safe else "REVEJA ANTES DE ENVIAR", 16)
+    pulse(draw, x + 89, y + 548, t, GREEN if safe else RED)
+
+
+def audience_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "QUEM PODE VER?", 21)
+    options = (("PÚBLICO", RED), ("AMIGOS", YELLOW), ("PRIVADO", GREEN))
+    selected = 2 if safe else int(t * 1.1) % 3
+    for i, (label, color) in enumerate(options):
+        yy = y + 130 + i * 105
+        rr(draw, (x + 35, yy, x + width - 35, yy + 78), 18,
+           (31, 38, 76), color if i == selected else (77, 98, 151),
+           4 if i == selected else 2)
+        draw.ellipse((x + 55, yy + 21, x + 91, yy + 57),
+                     fill=color if i == selected else (62, 69, 110))
+        text(draw, (x + 113, yy + 25), label, 19,
+             WHITE if i == selected else (166, 172, 203))
+    text(draw, (x + 58, y + 485),
+         "COMPARTILHE O MÍNIMO" if safe else "PENSE ANTES DE PUBLICAR",
+         16, GREEN if safe else YELLOW)
+
+
+def folders_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "ORGANIZAR ARQUIVOS", 20)
+    labels = ("TRABALHO", "PESSOAL", "RECIBOS", "BACKUP")
+    selected = int(t * 1.2) % 4
+    for i, label in enumerate(labels):
+        sx = x + 35 + (i % 2) * 168
+        sy = y + 125 + (i // 2) * 155
+        rr(draw, (sx, sy + 20, sx + 145, sy + 116), 16,
+           GREEN if safe and i == 3 else (40, 70, 111),
+           CYAN if i == selected else (91, 110, 166), 3)
+        rr(draw, (sx + 18, sy, sx + 85, sy + 35), 10,
+           GREEN if safe and i == 3 else (40, 70, 111))
+        text(draw, (sx + 16, sy + 56), label, 14,
+             YELLOW if i == selected else WHITE)
+        if i == selected:
+            pulse(draw, sx + 118, sy + 88, t, GREEN)
+    rr(draw, (x + 35, y + 460, x + width - 35, y + 522), 16,
+       (27, 74, 91), GREEN, 3)
+    text(draw, (x + 58, y + 480),
+         "CÓPIA CONFERIDA" if safe else "MOVER PARA A PASTA CERTA", 16)
+
+
+def transfer_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "PEDIDO URGENTE", 21,
+         GREEN if safe else RED)
+    rr(draw, (x + 35, y + 125, x + width - 35, y + 240), 18,
+       (61, 28, 62), RED if not safe else GREEN, 3)
+    text(draw, (x + 60, y + 151),
+         "IDENTIDADE CONFIRMADA" if safe else "TRANSFERÊNCIA AGORA?", 18)
+    text(draw, (x + 60, y + 194),
+         "FORA DO CHAT" if safe else "PARE E CONFIRME", 20,
+         GREEN if safe else YELLOW)
+    rr(draw, (x + 35, y + 300, x + width - 35, y + 380), 18,
+       (31, 38, 76), CYAN, 2)
+    text(draw, (x + 62, y + 326), "LIGAR PARA NÚMERO SALVO", 16)
+    rr(draw, (x + 35, y + 425, x + 180, y + 493), 18,
+       RED if not safe else (57, 67, 102))
+    rr(draw, (x + 222, y + 425, x + width - 35, y + 493), 18,
+       GREEN)
+    text(draw, (x + 74, y + 446), "PARAR", 17)
+    text(draw, (x + 250, y + 446), "CONFIRMAR", 17, NAVY)
+    pulse(draw, x + (292 if safe else 105), y + 536, t,
+          GREEN if safe else RED)
+
+
+def topic_ui(draw, t, topic_id, heading, safe=False):
+    heading = heading.upper()
+    if topic_id == "aplicativos-falsos":
+        if any(word in heading for word in ("DESENVOLVEDOR", "AVALIAÇÕES", "FONTE")):
+            app_store_ui(draw, t, safe)
+        else:
+            account_ui(draw, t, safe)
+    elif topic_id == "privacidade-fotos":
+        if "LOCALIZAÇÃO" in heading:
+            metadata_ui(draw, t, safe)
+        elif "QUEM VERÁ" in heading:
+            audience_ui(draw, t, safe)
+        else:
+            gallery_ui(draw, t, safe)
+    elif topic_id == "organizacao-arquivos":
+        folders_ui(draw, t, safe)
+    elif topic_id == "voz-falsa":
+        if any(word in heading for word in ("LINKS", "TRANSFERÊNCIAS")):
+            transfer_ui(draw, t, safe)
+        else:
+            call_ui(draw, t, safe)
+    else:
+        generic_result(draw, heading, safe)
+
+
 def generic_result(draw, heading, safe=True):
     x, y, width, _ = phone(draw)
     color = GREEN if safe else RED
@@ -260,31 +400,17 @@ def frame(global_t, durations, bounds, episode):
             text(draw, (48, 615 + line_index * 27), line, 18,
                  YELLOW if line_index == 0 else WHITE)
         pulse(draw, 477, 688, global_t, GREEN if beat == 2 else PINK)
-    elif kind in ("gallery_action",):
-        gallery_ui(draw, global_t, False)
-    elif kind in ("protected_file",):
-        gallery_ui(draw, global_t, True)
-    elif kind in ("account_action",):
-        account_ui(draw, global_t, False)
-    elif kind in ("security_result",):
-        account_ui(draw, global_t, True)
+    elif kind in ("gallery_action", "account_action"):
+        topic_ui(draw, global_t, topic_id, scene["heading"], False)
+    elif kind in ("protected_file", "security_result"):
+        topic_ui(draw, global_t, topic_id, scene["heading"], True)
     elif kind in ("phone_demonstration",):
         # Keep generic plan beats tied to the episode. A call screen belongs
         # only to voice-cloning stories; reusing it elsewhere is a visual
         # continuity error that a codec-only gate cannot detect.
-        if topic_id == "voz-falsa":
-            call_ui(draw, global_t, False)
-        elif topic_id == "aplicativos-falsos":
-            account_ui(draw, global_t, False)
-        else:
-            gallery_ui(draw, global_t, False)
+        topic_ui(draw, global_t, topic_id, scene["heading"], False)
     elif kind in ("phone_confirmation",):
-        if topic_id == "voz-falsa":
-            call_ui(draw, global_t, True)
-        elif topic_id == "aplicativos-falsos":
-            account_ui(draw, global_t, True)
-        else:
-            gallery_ui(draw, global_t, True)
+        topic_ui(draw, global_t, topic_id, scene["heading"], True)
     elif kind in ("phone_settings",):
         account_ui(draw, global_t, False)
     else:
