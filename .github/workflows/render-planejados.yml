@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/render_planned_hybrids.py'
+      - 'scripts/build_review_pack.py'
       - 'public/planning/2026-W49.json'
       - '.github/workflows/render-planejados.yml'
 
@@ -62,6 +63,10 @@ jobs:
             count=$((count + 1))
           done
           test "$count" -eq 4
+          python scripts/build_review_pack.py --folder "$folder"
+          test -s "$folder/review.json"
+          test -s "$folder/REVIEW.md"
+          test -s "$folder/review.html"
           python - <<'PY'
           import json
           from pathlib import Path
