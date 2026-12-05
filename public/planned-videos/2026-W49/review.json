@@ -1,0 +1,63 @@
+{
+  "week": "2026-W49",
+  "generated_utc": "2026-12-05T12:20:04+00:00",
+  "status": "awaiting_explicit_user_approval",
+  "approval_scope": "four_complete_videos_as_a_single_visual_format",
+  "release_candidate": false,
+  "scheduled": false,
+  "published": false,
+  "videos": [
+    {
+      "id": "2026-W49-voz-falsa",
+      "title": "Cuidado com a voz clonada",
+      "duration_s": 68.0,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W49/voz-falsa.mp4",
+      "preview": "public/planned-videos/2026-W49/voz-falsa-preview.jpg",
+      "video_sha256": "8c2286e91e6fce4e00406e09e306704ba6765dd8550c7daae06b5223e95c0331",
+      "video_bytes": 2289655,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W49-privacidade-fotos",
+      "title": "Suas fotos revelam mais do que parecem",
+      "duration_s": 64.6,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W49/privacidade-fotos.mp4",
+      "preview": "public/planned-videos/2026-W49/privacidade-fotos-preview.jpg",
+      "video_sha256": "2e0b150ac9c28125c193fdccf763fbbb235f0948a32464925ced73754a8809ec",
+      "video_bytes": 2376008,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W49-aplicativos-falsos",
+      "title": "App falso: quatro pistas",
+      "duration_s": 62.6,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W49/aplicativos-falsos.mp4",
+      "preview": "public/planned-videos/2026-W49/aplicativos-falsos-preview.jpg",
+      "video_sha256": "e8f538b2ec07d4260008962e2ea47807226b7cae9271a552ec62bc77ab1dfa74",
+      "video_bytes": 2200373,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W49-organizacao-arquivos",
+      "title": "Pare de perder documentos no celular",
+      "duration_s": 61.3,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W49/organizacao-arquivos.mp4",
+      "preview": "public/planned-videos/2026-W49/organizacao-arquivos-preview.jpg",
+      "video_sha256": "9f63c120fa307bb7e1e53f2b8e83fd7e0aa1c4d9fd48661545b12f0dae6cb217",
+      "video_bytes": 2309575,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    }
+  ]
+}
