@@ -99,6 +99,14 @@ def choose_presenter(topic_id, beat):
                               "personagem-resolucao.jpg"),
         "organizacao-arquivos": ("personagem-backup.jpg", "personagem-mestre.jpg",
                                 "personagem-resolucao.jpg"),
+        "comprovante-pix-falso": ("personagem-pix-alerta.jpg", "personagem-bloqueio.jpg",
+                                  "personagem-resolucao.jpg"),
+        "suporte-remoto": ("personagem-permissoes.jpg", "personagem-bloqueio.jpg",
+                           "personagem-resolucao.jpg"),
+        "celular-perdido": ("personagem-mestre.jpg", "personagem-bloqueio.jpg",
+                            "personagem-resolucao.jpg"),
+        "links-nuvem": ("personagem-backup.jpg", "personagem-bloqueio.jpg",
+                        "personagem-resolucao.jpg"),
     }
     names = choices.get(topic_id, ("personagem-mestre.jpg",
                                    "personagem-bloqueio.jpg",
@@ -308,6 +316,83 @@ def transfer_ui(draw, t, safe=False):
           GREEN if safe else RED)
 
 
+def payment_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "PIX RECEBIDO?", 21)
+    rr(draw, (x + 35, y + 120, x + width - 35, y + 238), 18,
+       (52, 32, 78), GREEN if safe else RED, 3)
+    text(draw, (x + 58, y + 145), "COMPROVANTE", 15, CYAN)
+    text(draw, (x + 58, y + 184),
+         "NÃO É CONFIRMAÇÃO" if not safe else "CONFERIDO NO BANCO", 19,
+         YELLOW if not safe else GREEN)
+    text(draw, (x + 35, y + 286), "EXTRATO DA CONTA", 16)
+    for i in range(3):
+        yy = y + 325 + i * 65
+        rr(draw, (x + 35, yy, x + width - 35, yy + 48), 12,
+           (31, 38, 76), (77, 98, 151), 2)
+        text(draw, (x + 54, yy + 13),
+             "CRÉDITO CONFIRMADO" if safe and i == 0 else "MOVIMENTO DA CONTA",
+             14, GREEN if safe and i == 0 else WHITE)
+    pulse(draw, x + width - 73, y + 530, t, GREEN if safe else RED)
+
+
+def remote_support_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "CONTROLE REMOTO", 21)
+    rr(draw, (x + 35, y + 120, x + width - 35, y + 236), 18,
+       (31, 38, 76), RED if not safe else GREEN, 3)
+    text(draw, (x + 58, y + 144), "COMPARTILHAR TELA", 16)
+    text(draw, (x + 58, y + 184),
+         "ATIVO" if not safe else "ENCERRADO", 24,
+         RED if not safe else GREEN)
+    rr(draw, (x + 35, y + 285, x + width - 35, y + 365), 16,
+       (61, 28, 62), PINK, 2)
+    text(draw, (x + 58, y + 310),
+         "NÃO INFORME CÓDIGOS" if not safe else "ACESSO BLOQUEADO", 18)
+    rr(draw, (x + 78, y + 425, x + width - 78, y + 500), 22,
+       GREEN if safe else RED)
+    text(draw, (x + 144, y + 449),
+         "PROTEGIDO" if safe else "ENCERRAR", 20, NAVY)
+    pulse(draw, x + width // 2, y + 548, t, GREEN if safe else RED)
+
+
+def lost_phone_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "CELULAR PERDIDO", 21)
+    rr(draw, (x + 35, y + 118, x + width - 35, y + 286), 18,
+       (30, 78, 98), CYAN, 3)
+    draw.line((x + 58, y + 248, x + 326, y + 152), fill=(74, 117, 148), width=6)
+    draw.line((x + 75, y + 150, x + 318, y + 252), fill=(74, 117, 148), width=5)
+    pulse(draw, x + 205, y + 199, t, GREEN if safe else RED)
+    actions = ("LOCALIZAR", "BLOQUEAR", "PROTEGER CONTA")
+    active = 2 if safe else int(t * 1.3) % 3
+    for i, label in enumerate(actions):
+        yy = y + 330 + i * 67
+        rr(draw, (x + 35, yy, x + width - 35, yy + 49), 13,
+           GREEN if i == active else (31, 38, 76),
+           GREEN if i == active else (77, 98, 151), 2)
+        text(draw, (x + 58, yy + 14), label, 15,
+             NAVY if i == active else WHITE)
+
+
+def cloud_link_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "LINK DA NUVEM", 21)
+    draw.ellipse((x + 88, y + 125, x + 304, y + 260),
+                 fill=(53, 100, 145), outline=CYAN, width=4)
+    text(draw, (x + 158, y + 164), "☁", 54, WHITE)
+    rr(draw, (x + 35, y + 305, x + width - 35, y + 383), 16,
+       (31, 38, 76), GREEN if safe else RED, 3)
+    text(draw, (x + 58, y + 331),
+         "ACESSO RESTRITO" if safe else "QUALQUER PESSOA COM O LINK", 15,
+         GREEN if safe else YELLOW)
+    rr(draw, (x + 35, y + 425, x + width - 35, y + 493), 16,
+       (27, 74, 91), CYAN, 2)
+    text(draw, (x + 58, y + 447),
+         "EXPIRAÇÃO ATIVADA" if safe else "REVISE A PERMISSÃO", 16)
+    pulse(draw, x + width - 73, y + 544, t, GREEN if safe else RED)
+
+
 def topic_ui(draw, t, topic_id, heading, safe=False):
     heading = heading.upper()
     if topic_id == "aplicativos-falsos":
@@ -329,6 +414,14 @@ def topic_ui(draw, t, topic_id, heading, safe=False):
             transfer_ui(draw, t, safe)
         else:
             call_ui(draw, t, safe)
+    elif topic_id == "comprovante-pix-falso":
+        payment_ui(draw, t, safe)
+    elif topic_id == "suporte-remoto":
+        remote_support_ui(draw, t, safe)
+    elif topic_id == "celular-perdido":
+        lost_phone_ui(draw, t, safe)
+    elif topic_id == "links-nuvem":
+        cloud_link_ui(draw, t, safe)
     else:
         generic_result(draw, heading, safe)
 
@@ -400,9 +493,9 @@ def frame(global_t, durations, bounds, episode):
             text(draw, (48, 615 + line_index * 27), line, 18,
                  YELLOW if line_index == 0 else WHITE)
         pulse(draw, 477, 688, global_t, GREEN if beat == 2 else PINK)
-    elif kind in ("gallery_action", "account_action"):
+    elif kind in ("gallery_action", "account_action", "payment_check"):
         topic_ui(draw, global_t, topic_id, scene["heading"], False)
-    elif kind in ("protected_file", "security_result"):
+    elif kind in ("protected_file", "security_result", "device_result"):
         topic_ui(draw, global_t, topic_id, scene["heading"], True)
     elif kind in ("phone_demonstration",):
         # Keep generic plan beats tied to the episode. A call screen belongs
@@ -412,7 +505,7 @@ def frame(global_t, durations, bounds, episode):
     elif kind in ("phone_confirmation",):
         topic_ui(draw, global_t, topic_id, scene["heading"], True)
     elif kind in ("phone_settings",):
-        account_ui(draw, global_t, False)
+        topic_ui(draw, global_t, topic_id, scene["heading"], False)
     else:
         generic_result(draw, scene["heading"], kind != "presenter_alert")
     caption = short_caption(scene["narration"], local, duration)

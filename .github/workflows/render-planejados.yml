@@ -12,7 +12,7 @@ on:
     paths:
       - 'scripts/render_planned_hybrids.py'
       - 'scripts/build_review_pack.py'
-      - 'public/planning/2026-W49.json'
+      - 'public/planning/*.json'
       - '.github/workflows/render-planejados.yml'
 
 permissions:
@@ -47,10 +47,16 @@ jobs:
         env:
           PLAN: ${{ inputs.plan || 'public/planning/2026-W49.json' }}
         run: python scripts/render_planned_hybrids.py --plan "$PLAN"
+      - name: Definir pasta semanal
+        env:
+          PLAN: ${{ inputs.plan || 'public/planning/2026-W49.json' }}
+        run: |
+          week=$(python -c 'import json,os; print(json.load(open(os.environ["PLAN"]))["week"])')
+          echo "FOLDER=public/planned-videos/$week" >> "$GITHUB_ENV"
       - name: Extrair folhas de contato e validar
         run: |
           set -euo pipefail
-          folder=public/planned-videos/2026-W49
+          folder="$FOLDER"
           count=0
           for movie in "$folder"/*.mp4; do
             slug=$(basename "$movie" .mp4)
@@ -70,7 +76,8 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          p=Path('public/planned-videos/2026-W49/catalog.json')
+          import os
+          p=Path(os.environ['FOLDER']) / 'catalog.json'
           d=json.loads(p.read_text())
           assert len(d['videos'])==4
           assert d['approved'] is False and d['scheduled'] is False and d['published'] is False
@@ -84,7 +91,7 @@ jobs:
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git reset --mixed origin/main
-            git add public/planned-videos/2026-W49
+            git add "$FOLDER"
             if git diff --cached --quiet; then exit 0; fi
             git commit -m 'TikTok IA: quatro híbridos W49 para revisão [skip ci]'
             if git push origin HEAD:main; then exit 0; fi

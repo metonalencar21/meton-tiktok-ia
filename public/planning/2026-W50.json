@@ -1,0 +1,559 @@
+{
+  "week": "2026-W50",
+  "profile": "@metonalencar",
+  "timezone": "America/Fortaleza",
+  "status": "planning_only_not_rendered",
+  "topic_bank_total": 24,
+  "used_legacy_topics": 12,
+  "remaining_after_plan": 4,
+  "episodes": [
+    {
+      "id": "2026-W50-comprovante-pix-falso",
+      "source_topic_id": "comprovante-pix-falso",
+      "title": "Comprovante de Pix não é pagamento",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Comprovante de Pix não é pagamento",
+          "narration": "Recebeu um comprovante? Confira o saldo antes de entregar o produto.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "ABRA O APLICATIVO DO BANCO",
+          "narration": "Imagens de comprovantes podem ser editadas ou reutilizadas.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "ABRA O APLICATIVO DO BANCO",
+          "narration": "Entre no aplicativo oficial do seu banco e procure a movimentação no extrato. Não confirme o recebimento apenas pelo arquivo enviado em uma conversa.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "CONFIRA VALOR E DESTINATÁRIO",
+          "narration": "No extrato, verifique o valor, a data, o horário e a conta que recebeu.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "CONFIRA VALOR E DESTINATÁRIO",
+          "narration": "Um comprovante verdadeiro de outra operação também pode causar confusão. Compare todos os dados antes de liberar mercadoria ou serviço.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "CUIDADO COM AGENDAMENTO",
+          "narration": "Um Pix agendado ainda pode não ter sido concluído.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "CUIDADO COM AGENDAMENTO",
+          "narration": "Procure a indicação de crédito efetivo na conta, e não apenas uma promessa futura de transferência. Se houver dúvida, aguarde a confirmação oficial do banco.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "NÃO CLIQUE PARA RECEBER",
+          "narration": "Você não precisa abrir links enviados pelo pagador para receber um Pix comum.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "NÃO CLIQUE PARA RECEBER",
+          "narration": "Mensagens que pedem senha, código ou taxa merecem desconfiança. Acesse o banco diretamente e procure o suporte oficial se necessário.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Salve esta orientação e confira sempre o extrato antes de concluir uma venda.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W50-suporte-remoto",
+      "source_topic_id": "suporte-remoto",
+      "title": "O falso suporte quer controlar sua tela",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "O falso suporte quer controlar sua tela",
+          "narration": "Um atendente pediu para instalar um aplicativo de acesso remoto? Pare.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "NÃO INSTALE SOB PRESSÃO",
+          "narration": "Criminosos podem se apresentar como banco, loja ou empresa de tecnologia e pedir a instalação de ferramentas de controle remoto.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "NÃO INSTALE SOB PRESSÃO",
+          "narration": "Interrompa a conversa e confirme a solicitação pelos canais oficiais antes de qualquer instalação.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "NUNCA MOSTRE SENHAS",
+          "narration": "Durante um compartilhamento de tela, informações bancárias, códigos e notificações podem ficar visíveis.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "NUNCA MOSTRE SENHAS",
+          "narration": "Instituições sérias não precisam que você revele senha completa ou código de autenticação para resolver um atendimento comum.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "REVOGUE O ACESSO",
+          "narration": "Se instalou uma ferramenta por orientação suspeita, desconecte o aparelho da internet, remova o aplicativo e revise permissões de acessibilidade e administração.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "REVOGUE O ACESSO",
+          "narration": "Procure ajuda oficial antes de voltar a usar contas sensíveis.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "AVISE O BANCO RAPIDAMENTE",
+          "narration": "Caso tenha aberto o aplicativo bancário ou feito transferências durante o acesso remoto, contate imediatamente a instituição por um número oficial.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "AVISE O BANCO RAPIDAMENTE",
+          "narration": "Registre o ocorrido e altere credenciais usando um aparelho confiável.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Compartilhe para que outras pessoas reconheçam o golpe do falso suporte.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W50-celular-perdido",
+      "source_topic_id": "celular-perdido",
+      "title": "Perdeu o celular? Aja nesta ordem",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Perdeu o celular? Aja nesta ordem",
+          "narration": "Os primeiros minutos após perder o celular podem proteger suas contas.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "TENTE LOCALIZAR COM SEGURANÇA",
+          "narration": "Use o recurso oficial de localização do sistema em outro aparelho confiável.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "TENTE LOCALIZAR COM SEGURANÇA",
+          "narration": "Não vá sozinho a um endereço desconhecido. Se houver indício de furto, preserve as informações e procure as autoridades competentes.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "BLOQUEIE O APARELHO",
+          "narration": "Ative o modo perdido ou bloqueio remoto e exiba apenas um contato alternativo.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "BLOQUEIE O APARELHO",
+          "narration": "Evite colocar dados pessoais demais na mensagem da tela. A exclusão remota pode ser considerada se a recuperação parecer improvável.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "PROTEJA AS CONTAS PRINCIPAIS",
+          "narration": "Altere primeiro a senha do e-mail principal, pois ele costuma recuperar outras contas.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "PROTEJA AS CONTAS PRINCIPAIS",
+          "narration": "Depois revise banco, mensagens e redes sociais. Encerre sessões desconhecidas e confirme se telefones de recuperação não foram alterados.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "FALE COM OPERADORA E BANCO",
+          "narration": "Solicite o bloqueio da linha e siga as orientações da operadora sobre o chip.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "FALE COM OPERADORA E BANCO",
+          "narration": "Avise instituições financeiras se o aparelho tinha acesso a elas. Guarde protocolos e registre a ocorrência quando for apropriado.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Salve este passo a passo antes de precisar dele.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W50-links-nuvem",
+      "source_topic_id": "links-nuvem",
+      "title": "Seu link da nuvem pode estar público",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Seu link da nuvem pode estar público",
+          "narration": "Compartilhar um arquivo por link pode abrir acesso para mais pessoas do que você imagina.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "VEJA QUEM TEM ACESSO",
+          "narration": "Abra as configurações de compartilhamento e confira se o arquivo está restrito a pessoas específicas ou disponível para qualquer pessoa com o link.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "VEJA QUEM TEM ACESSO",
+          "narration": "Escolha a opção mínima necessária para a tarefa.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "DEFINA A PERMISSÃO CERTA",
+          "narration": "Quem só precisa consultar não deve receber permissão para editar ou reorganizar arquivos.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "DEFINA A PERMISSÃO CERTA",
+          "narration": "Separe visualização, comentário e edição conforme a necessidade. Isso reduz alterações acidentais e exposição desnecessária.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "RETIRE ACESSOS ANTIGOS",
+          "narration": "Links enviados para trabalhos concluídos podem continuar ativos.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "RETIRE ACESSOS ANTIGOS",
+          "narration": "Faça revisões periódicas, remova pessoas que não participam mais e desative links públicos que perderam a finalidade. Documentos sensíveis merecem atenção especial.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "EVITE DADOS DESNECESSÁRIOS",
+          "narration": "Antes de compartilhar, confira se o arquivo contém documentos, endereços, assinaturas ou informações de terceiros que não precisam aparecer.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "EVITE DADOS DESNECESSÁRIOS",
+          "narration": "Crie uma cópia com apenas o conteúdo necessário quando isso for mais seguro.",
+          "visual_beats": [
+            "presenter_context",
+            "gallery_action",
+            "protected_file"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Revise hoje os links compartilhados nas suas contas de nuvem.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    }
+  ]
+}
