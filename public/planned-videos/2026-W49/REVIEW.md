@@ -10,7 +10,7 @@ Assista aos quatro arquivos completos. A aprovação deve abranger o formato vis
 
 ![Folha de contato de Cuidado com a voz clonada](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2026-W49/voz-falsa-preview.jpg?raw=1)
 
-SHA-256: `8c2286e91e6fce4e00406e09e306704ba6765dd8550c7daae06b5223e95c0331`
+SHA-256: `84b4f4895f27c1f5f8eac0c6e9495e1d13a41fcd762ee72a7adfb0d83cd7dbae`
 
 ## 2. Suas fotos revelam mais do que parecem
 
@@ -18,7 +18,7 @@ SHA-256: `8c2286e91e6fce4e00406e09e306704ba6765dd8550c7daae06b5223e95c0331`
 
 ![Folha de contato de Suas fotos revelam mais do que parecem](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2026-W49/privacidade-fotos-preview.jpg?raw=1)
 
-SHA-256: `2e0b150ac9c28125c193fdccf763fbbb235f0948a32464925ced73754a8809ec`
+SHA-256: `56af48bcd818019876b7421f1d25db9b8e060524193bfd4b25b1caa741cdb91e`
 
 ## 3. App falso: quatro pistas
 
@@ -26,7 +26,7 @@ SHA-256: `2e0b150ac9c28125c193fdccf763fbbb235f0948a32464925ced73754a8809ec`
 
 ![Folha de contato de App falso: quatro pistas](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2026-W49/aplicativos-falsos-preview.jpg?raw=1)
 
-SHA-256: `e8f538b2ec07d4260008962e2ea47807226b7cae9271a552ec62bc77ab1dfa74`
+SHA-256: `2c2069feaa8580893aae489f2c41d65475537deb7c2f8f4870b24a2ffd2ad139`
 
 ## 4. Pare de perder documentos no celular
 
@@ -34,7 +34,7 @@ SHA-256: `e8f538b2ec07d4260008962e2ea47807226b7cae9271a552ec62bc77ab1dfa74`
 
 ![Folha de contato de Pare de perder documentos no celular](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2026-W49/organizacao-arquivos-preview.jpg?raw=1)
 
-SHA-256: `9f63c120fa307bb7e1e53f2b8e83fd7e0aa1c4d9fd48661545b12f0dae6cb217`
+SHA-256: `1eabe34d2663d1b3cb8a58ce11d931870da7a6fac7b47f26e9dc883f10bf5977`
 
 ## Gate
 

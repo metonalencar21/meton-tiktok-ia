@@ -1,6 +1,6 @@
 {
   "week": "2026-W49",
-  "generated_utc": "2026-12-05T12:20:04+00:00",
+  "generated_utc": "2026-12-06T12:28:18+00:00",
   "status": "awaiting_explicit_user_approval",
   "approval_scope": "four_complete_videos_as_a_single_visual_format",
   "release_candidate": false,
@@ -14,8 +14,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2026-W49/voz-falsa.mp4",
       "preview": "public/planned-videos/2026-W49/voz-falsa-preview.jpg",
-      "video_sha256": "8c2286e91e6fce4e00406e09e306704ba6765dd8550c7daae06b5223e95c0331",
-      "video_bytes": 2289655,
+      "video_sha256": "84b4f4895f27c1f5f8eac0c6e9495e1d13a41fcd762ee72a7adfb0d83cd7dbae",
+      "video_bytes": 2288973,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -27,8 +27,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2026-W49/privacidade-fotos.mp4",
       "preview": "public/planned-videos/2026-W49/privacidade-fotos-preview.jpg",
-      "video_sha256": "2e0b150ac9c28125c193fdccf763fbbb235f0948a32464925ced73754a8809ec",
-      "video_bytes": 2376008,
+      "video_sha256": "56af48bcd818019876b7421f1d25db9b8e060524193bfd4b25b1caa741cdb91e",
+      "video_bytes": 2374580,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -40,8 +40,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2026-W49/aplicativos-falsos.mp4",
       "preview": "public/planned-videos/2026-W49/aplicativos-falsos-preview.jpg",
-      "video_sha256": "e8f538b2ec07d4260008962e2ea47807226b7cae9271a552ec62bc77ab1dfa74",
-      "video_bytes": 2200373,
+      "video_sha256": "2c2069feaa8580893aae489f2c41d65475537deb7c2f8f4870b24a2ffd2ad139",
+      "video_bytes": 2202530,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -53,8 +53,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2026-W49/organizacao-arquivos.mp4",
       "preview": "public/planned-videos/2026-W49/organizacao-arquivos-preview.jpg",
-      "video_sha256": "9f63c120fa307bb7e1e53f2b8e83fd7e0aa1c4d9fd48661545b12f0dae6cb217",
-      "video_bytes": 2309575,
+      "video_sha256": "1eabe34d2663d1b3cb8a58ce11d931870da7a6fac7b47f26e9dc883f10bf5977",
+      "video_bytes": 2309784,
       "approved": false,
       "scheduled": false,
       "published": false
