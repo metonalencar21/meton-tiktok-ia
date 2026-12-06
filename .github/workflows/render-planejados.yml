@@ -103,7 +103,8 @@ jobs:
             git reset --mixed origin/main
             git add "$FOLDER"
             if git diff --cached --quiet; then exit 0; fi
-            git commit -m 'TikTok IA: quatro híbridos W49 para revisão [skip ci]'
+            week=$(basename "$FOLDER")
+            git commit -m "TikTok IA: quatro híbridos $week para revisão [skip ci]"
             if git push origin HEAD:main; then exit 0; fi
             sleep $((attempt * 3))
           done
