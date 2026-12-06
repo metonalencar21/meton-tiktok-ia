@@ -1,0 +1,63 @@
+{
+  "week": "2026-W50",
+  "generated_utc": "2026-12-06T12:31:34+00:00",
+  "status": "awaiting_explicit_user_approval",
+  "approval_scope": "four_complete_videos_as_a_single_visual_format",
+  "release_candidate": false,
+  "scheduled": false,
+  "published": false,
+  "videos": [
+    {
+      "id": "2026-W50-comprovante-pix-falso",
+      "title": "Comprovante de Pix não é pagamento",
+      "duration_s": 64.4,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W50/comprovante-pix-falso.mp4",
+      "preview": "public/planned-videos/2026-W50/comprovante-pix-falso-preview.jpg",
+      "video_sha256": "2be3fc5cec7782cb1c8c5865e4e585e43a71221ec00b29a9975e191181d46b99",
+      "video_bytes": 2255648,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W50-suporte-remoto",
+      "title": "O falso suporte quer controlar sua tela",
+      "duration_s": 66.8,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W50/suporte-remoto.mp4",
+      "preview": "public/planned-videos/2026-W50/suporte-remoto-preview.jpg",
+      "video_sha256": "8d68d3a1bc758a0e94251340d52e906fda16ceb90ba9cbcf5256edac62fdf3b4",
+      "video_bytes": 2309022,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W50-celular-perdido",
+      "title": "Perdeu o celular? Aja nesta ordem",
+      "duration_s": 64.3,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W50/celular-perdido.mp4",
+      "preview": "public/planned-videos/2026-W50/celular-perdido-preview.jpg",
+      "video_sha256": "0cadb80e617efffa09e664f735fe0310b97c23081b30bce9c991d13c0b881b6d",
+      "video_bytes": 2319790,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W50-links-nuvem",
+      "title": "Seu link da nuvem pode estar público",
+      "duration_s": 65.1,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W50/links-nuvem.mp4",
+      "preview": "public/planned-videos/2026-W50/links-nuvem-preview.jpg",
+      "video_sha256": "ce7a5d47dbff15dae721f1228c7e873020b58be246c5e3bf07b31e5583ee98d8",
+      "video_bytes": 2361232,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    }
+  ]
+}
