@@ -1,0 +1,559 @@
+{
+  "week": "2026-W51",
+  "profile": "@metonalencar",
+  "timezone": "America/Fortaleza",
+  "status": "planning_only_not_rendered",
+  "topic_bank_total": 24,
+  "used_legacy_topics": 12,
+  "remaining_after_plan": 0,
+  "episodes": [
+    {
+      "id": "2026-W51-boleto-falso",
+      "source_topic_id": "boleto-falso",
+      "title": "Boleto falso: confira antes de pagar",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Boleto falso: confira antes de pagar",
+          "narration": "O logotipo pode estar certo e o dinheiro ainda ir para outra pessoa.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "CONFIRA O BENEFICIÁRIO",
+          "narration": "No aplicativo do banco, leia o nome e o documento do beneficiário antes de confirmar.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "CONFIRA O BENEFICIÁRIO",
+          "narration": "Compare essas informações com a empresa ou pessoa que deveria receber. Um boleto visualmente convincente pode ter outros dados de cobrança.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "USE O CANAL OFICIAL",
+          "narration": "Emita a segunda via pelo aplicativo ou site digitado por você, não por links recebidos em mensagens inesperadas.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "USE O CANAL OFICIAL",
+          "narration": "Se o endereço parecer diferente, pare e procure o atendimento oficial da empresa.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "DESCONFIE DE MUDANÇAS",
+          "narration": "Uma cobrança com desconto incomum, urgência ou troca repentina de beneficiário merece verificação adicional.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "DESCONFIE DE MUDANÇAS",
+          "narration": "Ligue para um contato conhecido e confirme o documento. Não use o telefone informado apenas na mensagem suspeita.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "GUARDE O COMPROVANTE",
+          "narration": "Depois do pagamento, salve o registro e acompanhe a baixa da cobrança.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "GUARDE O COMPROVANTE",
+          "narration": "Se perceber erro ou fraude, contate o banco rapidamente e reúna boleto, conversa e comprovante para explicar o ocorrido.",
+          "visual_beats": [
+            "presenter_alert",
+            "payment_check",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Envie estas verificações a alguém que costuma pagar boletos pelo celular.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W51-chaves-acesso",
+      "source_topic_id": "chaves-acesso",
+      "title": "Chave de acesso pode substituir a senha",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Chave de acesso pode substituir a senha",
+          "narration": "Seu celular já pode oferecer uma forma de entrar sem digitar senha.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "ENTENDA A PROPOSTA",
+          "narration": "Chaves de acesso usam o desbloqueio do aparelho para confirmar sua identidade e podem reduzir golpes que roubam senhas por páginas falsas.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "ENTENDA A PROPOSTA",
+          "narration": "A disponibilidade depende do serviço, do dispositivo e da configuração da conta.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "CADASTRE EM APARELHO CONFIÁVEL",
+          "narration": "Ative o recurso somente em dispositivos protegidos por PIN, biometria ou senha de tela.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "CADASTRE EM APARELHO CONFIÁVEL",
+          "narration": "Evite cadastrar uma chave em aparelhos compartilhados. Leia quais contas e métodos de sincronização participam da configuração.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "PLANEJE A RECUPERAÇÃO",
+          "narration": "Antes de depender apenas da chave de acesso, revise os meios de recuperação da conta e mantenha contatos atualizados.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "PLANEJE A RECUPERAÇÃO",
+          "narration": "Entenda como entrar em um aparelho novo ou recuperar acesso caso o dispositivo seja perdido.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "NÃO APROVE PEDIDOS ESTRANHOS",
+          "narration": "A tecnologia não elimina todos os golpes.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "NÃO APROVE PEDIDOS ESTRANHOS",
+          "narration": "Se aparecer uma solicitação de login que você não iniciou, negue e revise a segurança da conta. Nunca compartilhe códigos ou autorize acesso por pressão.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Veja quais das suas contas importantes já oferecem chaves de acesso.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W51-celular-aquecendo",
+      "source_topic_id": "celular-aquecendo",
+      "title": "Celular aquecendo demais? Investigue",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Celular aquecendo demais? Investigue",
+          "narration": "Calor excessivo pode ser sinal de uso intenso, ambiente quente ou problema técnico.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "SAIA DO CALOR",
+          "narration": "Retire o aparelho do sol, pare tarefas pesadas e leve-o para um local ventilado.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "SAIA DO CALOR",
+          "narration": "Não coloque o celular em geladeira ou água, porque mudanças bruscas e umidade podem causar danos adicionais.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "RETIRE O CARREGADOR",
+          "narration": "Se o aquecimento ocorrer durante a carga, desconecte o aparelho e verifique cabo, fonte e tomada.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "RETIRE O CARREGADOR",
+          "narration": "Use acessórios compatíveis e em bom estado. Não cubra o celular nem carregue sobre superfícies que retêm calor.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "VEJA O QUE ESTÁ CONSUMINDO",
+          "narration": "Confira o painel de bateria para identificar aplicativos com atividade intensa em primeiro ou segundo plano.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "VEJA O QUE ESTÁ CONSUMINDO",
+          "narration": "Feche tarefas que não precisa e instale atualizações oficiais. Evite aplicativos que prometem resfriamento milagroso.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "PROCURE AVALIAÇÃO SE PERSISTIR",
+          "narration": "Interrompa o uso se houver inchaço, cheiro estranho, desligamentos ou calor incomum persistente.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "PROCURE AVALIAÇÃO SE PERSISTIR",
+          "narration": "Não perfure nem pressione a bateria. Procure assistência qualificada e siga as orientações do fabricante.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_settings",
+            "device_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Salve estas medidas para agir com calma se o aparelho superaquecer.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W51-videochamada-falsa",
+      "source_topic_id": "videochamada-falsa",
+      "title": "Nem toda videochamada prova identidade",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Nem toda videochamada prova identidade",
+          "narration": "Imagem e voz convincentes também podem ser manipuladas.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "DESCONFIE DO PEDIDO URGENTE",
+          "narration": "Uma chamada inesperada que exige dinheiro, senha ou segredo deve ser confirmada.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "DESCONFIE DO PEDIDO URGENTE",
+          "narration": "Golpistas podem usar gravações, filtros ou inteligência artificial para imitar pessoas. A aparência sozinha não encerra a verificação.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "RETORNE PARA UM CONTATO CONHECIDO",
+          "narration": "Encerre a chamada e telefone para um número que já estava salvo.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "RETORNE PARA UM CONTATO CONHECIDO",
+          "narration": "Não use contatos enviados durante a conversa suspeita. Para assuntos financeiros, confirme também com outra pessoa ou canal independente.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "OBSERVE SEM DEPENDER DE SINAIS",
+          "narration": "Falhas de sincronização e imagem estranha podem levantar suspeita, mas vídeos falsos também podem parecer naturais.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "OBSERVE SEM DEPENDER DE SINAIS",
+          "narration": "Não confie apenas em detalhes visuais; adote sempre um procedimento de confirmação fora da chamada.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "COMBINE UM PROCEDIMENTO FAMILIAR",
+          "narration": "Defina previamente como a família confirmará pedidos urgentes, por exemplo retornando ao número conhecido e consultando outra pessoa.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "COMBINE UM PROCEDIMENTO FAMILIAR",
+          "narration": "Evite perguntas baseadas em informações públicas que possam ser descobertas nas redes sociais.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Compartilhe para lembrar que pedidos urgentes exigem confirmação independente.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    }
+  ]
+}

@@ -107,6 +107,14 @@ def choose_presenter(topic_id, beat):
                             "personagem-resolucao.jpg"),
         "links-nuvem": ("personagem-backup.jpg", "personagem-bloqueio.jpg",
                         "personagem-resolucao.jpg"),
+        "boleto-falso": ("personagem-pix-alerta.jpg", "personagem-bloqueio.jpg",
+                         "personagem-resolucao.jpg"),
+        "chaves-acesso": ("personagem-senhas.jpg", "personagem-bloqueio.jpg",
+                          "personagem-resolucao.jpg"),
+        "celular-aquecendo": ("personagem-mestre.jpg", "personagem-bloqueio.jpg",
+                              "personagem-resolucao.jpg"),
+        "videochamada-falsa": ("personagem-ligacao.jpg", "personagem-bloqueio.jpg",
+                               "personagem-resolucao.jpg"),
     }
     names = choices.get(topic_id, ("personagem-mestre.jpg",
                                    "personagem-bloqueio.jpg",
@@ -393,6 +401,49 @@ def cloud_link_ui(draw, t, safe=False):
     pulse(draw, x + width - 73, y + 544, t, GREEN if safe else RED)
 
 
+def heat_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "TEMPERATURA DO CELULAR", 18)
+    level = 52 if safe else 82 + int(8 * abs(math.sin(t * 1.7)))
+    color = GREEN if safe else RED
+    rr(draw, (x + 72, y + 120, x + 128, y + 375), 28,
+       (31, 38, 76), WHITE, 3)
+    fill_top = y + 350 - int(210 * min(100, level) / 100)
+    rr(draw, (x + 84, fill_top, x + 116, y + 363), 16, color)
+    draw.ellipse((x + 62, y + 335, x + 138, y + 411), fill=color)
+    text(draw, (x + 177, y + 142), f"{level}%", 44, color)
+    text(draw, (x + 177, y + 211),
+         "NORMAL" if safe else "MUITO QUENTE", 20,
+         GREEN if safe else YELLOW)
+    actions = ("RETIRE A CAPA", "FECHE APPS", "PARE DE CARREGAR")
+    for i, label in enumerate(actions):
+        yy = y + 300 + i * 67
+        rr(draw, (x + 177, yy, x + width - 35, yy + 49), 12,
+           (31, 38, 76), GREEN if safe and i == 2 else (77, 98, 151), 2)
+        text(draw, (x + 193, yy + 14), label, 13)
+    pulse(draw, x + width - 72, y + 535, t, color)
+
+
+def video_call_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "VIDEOCHAMADA", 21)
+    rr(draw, (x + 35, y + 116, x + width - 35, y + 350), 18,
+       (36, 48, 88), CYAN, 3)
+    draw.ellipse((x + 135, y + 142, x + 267, y + 274),
+                 fill=(79, 61, 114), outline=PINK, width=4)
+    text(draw, (x + 178, y + 178), "?", 48, YELLOW)
+    rr(draw, (x + 260, y + 264, x + 342, y + 332), 14,
+       (24, 31, 65), GREEN if safe else RED, 2)
+    text(draw, (x + 286, y + 282), "✓" if safe else "!", 28,
+         GREEN if safe else RED)
+    rr(draw, (x + 35, y + 395, x + width - 35, y + 468), 16,
+       (31, 38, 76), GREEN if safe else RED, 3)
+    text(draw, (x + 58, y + 420),
+         "CONFIRMADO FORA DA CHAMADA" if safe else "IMAGEM TAMBÉM PODE ENGANAR",
+         14, GREEN if safe else YELLOW)
+    pulse(draw, x + width // 2, y + 535, t, GREEN if safe else RED)
+
+
 def topic_ui(draw, t, topic_id, heading, safe=False):
     heading = heading.upper()
     if topic_id == "aplicativos-falsos":
@@ -422,6 +473,14 @@ def topic_ui(draw, t, topic_id, heading, safe=False):
         lost_phone_ui(draw, t, safe)
     elif topic_id == "links-nuvem":
         cloud_link_ui(draw, t, safe)
+    elif topic_id == "boleto-falso":
+        payment_ui(draw, t, safe)
+    elif topic_id == "chaves-acesso":
+        account_ui(draw, t, safe)
+    elif topic_id == "celular-aquecendo":
+        heat_ui(draw, t, safe)
+    elif topic_id == "videochamada-falsa":
+        video_call_ui(draw, t, safe)
     else:
         generic_result(draw, heading, safe)
 
