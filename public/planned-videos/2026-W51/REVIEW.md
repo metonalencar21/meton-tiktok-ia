@@ -10,7 +10,7 @@ Assista aos quatro arquivos completos. A aprovação deve abranger o formato vis
 
 ![Folha de contato de Boleto falso: confira antes de pagar](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2026-W51/boleto-falso-preview.jpg?raw=1)
 
-SHA-256: `75b23b90b387e9291db343b41662123fa1bd4cb6c9075768e06fb472521cbbd2`
+SHA-256: `05634fbef57998b5f6b25264a675dd2cda3c75354731e9fc08729c911da0b20e`
 
 ## 2. Chave de acesso pode substituir a senha
 
@@ -18,7 +18,7 @@ SHA-256: `75b23b90b387e9291db343b41662123fa1bd4cb6c9075768e06fb472521cbbd2`
 
 ![Folha de contato de Chave de acesso pode substituir a senha](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2026-W51/chaves-acesso-preview.jpg?raw=1)
 
-SHA-256: `c46f573d25fe67fde86c3ac32e39b2bb03230b9a73e15568ec0c409f93e4bbf4`
+SHA-256: `bf22a711a1aad471f37f47450e36353411f3b024d2e86e6463435388651a8e8a`
 
 ## 3. Celular aquecendo demais? Investigue
 
@@ -26,7 +26,7 @@ SHA-256: `c46f573d25fe67fde86c3ac32e39b2bb03230b9a73e15568ec0c409f93e4bbf4`
 
 ![Folha de contato de Celular aquecendo demais? Investigue](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2026-W51/celular-aquecendo-preview.jpg?raw=1)
 
-SHA-256: `f3089efe4299a3dd5c9109812e415e79f4e3e7cc9a150da41b769a141d7609e9`
+SHA-256: `e1060f311e3cdee7ea3a68cc6915350bcdb71b3a69da0ccae3663cbf1e494a6b`
 
 ## 4. Nem toda videochamada prova identidade
 
@@ -34,7 +34,7 @@ SHA-256: `f3089efe4299a3dd5c9109812e415e79f4e3e7cc9a150da41b769a141d7609e9`
 
 ![Folha de contato de Nem toda videochamada prova identidade](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2026-W51/videochamada-falsa-preview.jpg?raw=1)
 
-SHA-256: `185c5c2f2fdf7ae9dadf25a372bdc4d9bb20d4eb7d1e790f5980615a599f84f8`
+SHA-256: `6c3284c765e644a30e314bde7c0bd9450f83c91f8436724bb9ce69462244602c`
 
 ## Gate
 

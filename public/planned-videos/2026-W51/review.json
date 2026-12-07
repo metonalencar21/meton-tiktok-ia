@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generated_utc": "2026-12-07T12:33:31+00:00",
+  "generated_utc": "2026-12-07T12:38:37+00:00",
   "status": "awaiting_explicit_user_approval",
   "approval_scope": "four_complete_videos_as_a_single_visual_format",
   "release_candidate": false,
@@ -14,8 +14,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2026-W51/boleto-falso.mp4",
       "preview": "public/planned-videos/2026-W51/boleto-falso-preview.jpg",
-      "video_sha256": "75b23b90b387e9291db343b41662123fa1bd4cb6c9075768e06fb472521cbbd2",
-      "video_bytes": 2243243,
+      "video_sha256": "05634fbef57998b5f6b25264a675dd2cda3c75354731e9fc08729c911da0b20e",
+      "video_bytes": 2239055,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -27,8 +27,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2026-W51/chaves-acesso.mp4",
       "preview": "public/planned-videos/2026-W51/chaves-acesso-preview.jpg",
-      "video_sha256": "c46f573d25fe67fde86c3ac32e39b2bb03230b9a73e15568ec0c409f93e4bbf4",
-      "video_bytes": 2400525,
+      "video_sha256": "bf22a711a1aad471f37f47450e36353411f3b024d2e86e6463435388651a8e8a",
+      "video_bytes": 2428465,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -40,8 +40,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2026-W51/celular-aquecendo.mp4",
       "preview": "public/planned-videos/2026-W51/celular-aquecendo-preview.jpg",
-      "video_sha256": "f3089efe4299a3dd5c9109812e415e79f4e3e7cc9a150da41b769a141d7609e9",
-      "video_bytes": 2289984,
+      "video_sha256": "e1060f311e3cdee7ea3a68cc6915350bcdb71b3a69da0ccae3663cbf1e494a6b",
+      "video_bytes": 2293454,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -53,8 +53,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2026-W51/videochamada-falsa.mp4",
       "preview": "public/planned-videos/2026-W51/videochamada-falsa-preview.jpg",
-      "video_sha256": "185c5c2f2fdf7ae9dadf25a372bdc4d9bb20d4eb7d1e790f5980615a599f84f8",
-      "video_bytes": 2228833,
+      "video_sha256": "6c3284c765e644a30e314bde7c0bd9450f83c91f8436724bb9ce69462244602c",
+      "video_bytes": 2228689,
       "approved": false,
       "scheduled": false,
       "published": false
