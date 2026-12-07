@@ -1,0 +1,16 @@
+{
+  "id": "2026-W51-chaves-acesso",
+  "source_topic_id": "chaves-acesso",
+  "title": "Chave de acesso pode substituir a senha",
+  "file": "public/planned-videos/2026-W51/chaves-acesso.mp4",
+  "duration_s": 65.1,
+  "scene_count": 10,
+  "visual_beats": 30,
+  "format": "720x1280 H264 AAC 30fps",
+  "visual_style": "HYBRID CGI KEYFRAMES + TOPIC-SPECIFIC ANIMATED UI",
+  "narration": "pt-BR-FranciscaNeural",
+  "approved": false,
+  "scheduled": false,
+  "published": false,
+  "note": "CGI 2.5D sem rig articulado ou lip-sync; revisão visual obrigatória."
+}
