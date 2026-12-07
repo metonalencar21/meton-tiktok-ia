@@ -344,6 +344,58 @@ def payment_ui(draw, t, safe=False):
     pulse(draw, x + width - 73, y + 530, t, GREEN if safe else RED)
 
 
+def boleto_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "BOLETO PARA PAGAR", 20)
+    rr(draw, (x + 35, y + 115, x + width - 35, y + 225), 18,
+       (52, 32, 78), GREEN if safe else RED, 3)
+    text(draw, (x + 58, y + 140), "BENEFICIÁRIO", 15, CYAN)
+    text(draw, (x + 58, y + 178),
+         "NOME CONFERIDO" if safe else "NOME DIFERENTE? PARE", 18,
+         GREEN if safe else YELLOW)
+    text(draw, (x + 35, y + 270), "LINHA DIGITÁVEL", 16)
+    digits = ("34191", "79001", "01043", "51004")
+    for i, value in enumerate(digits):
+        xx = x + 35 + i * 83
+        rr(draw, (xx, y + 310, xx + 72, y + 362), 10,
+           (31, 38, 76), (77, 98, 151), 2)
+        text(draw, (xx + 11, y + 326), value, 13,
+             GREEN if safe else WHITE)
+    rr(draw, (x + 35, y + 410, x + width - 35, y + 480), 16,
+       (27, 74, 91), GREEN if safe else RED, 3)
+    text(draw, (x + 58, y + 433),
+         "CONFIRMADO NO APP DO BANCO" if safe else "CONFIRA ANTES DE PAGAR", 15,
+         GREEN if safe else YELLOW)
+    pulse(draw, x + width - 73, y + 535, t, GREEN if safe else RED)
+
+
+def passkey_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "CHAVE DE ACESSO", 21)
+    rr(draw, (x + 35, y + 116, x + width - 35, y + 245), 18,
+       (31, 38, 76), GREEN if safe else CYAN, 3)
+    draw.ellipse((x + 65, y + 143, x + 143, y + 221),
+                 fill=(43, 78, 105), outline=GREEN if safe else PINK, width=4)
+    text(draw, (x + 88, y + 163), "◎", 34, GREEN if safe else YELLOW)
+    text(draw, (x + 169, y + 146), "USE ESTE APARELHO", 15)
+    text(draw, (x + 169, y + 184),
+         "IDENTIDADE CONFIRMADA" if safe else "CONFIRME COM BIOMETRIA", 14,
+         GREEN if safe else YELLOW)
+    steps = ("SERVIÇO CORRETO", "APARELHO CONFIÁVEL", "RECUPERAÇÃO ATIVA")
+    active = 2 if safe else int(t * 1.2) % 3
+    for i, label in enumerate(steps):
+        yy = y + 292 + i * 70
+        rr(draw, (x + 35, yy, x + width - 35, yy + 52), 13,
+           GREEN if safe and i <= active else (31, 38, 76),
+           GREEN if safe and i <= active else (77, 98, 151), 2)
+        text(draw, (x + 55, yy + 16), label, 14,
+             NAVY if safe and i <= active else WHITE)
+        text(draw, (x + width - 82, yy + 13),
+             "✓" if safe and i <= active else "•", 20,
+             NAVY if safe and i <= active else CYAN)
+    pulse(draw, x + width - 73, y + 535, t, GREEN if safe else PINK)
+
+
 def remote_support_ui(draw, t, safe=False):
     x, y, width, _ = phone(draw)
     text(draw, (x + 35, y + 55), "CONTROLE REMOTO", 21)
@@ -474,9 +526,9 @@ def topic_ui(draw, t, topic_id, heading, safe=False):
     elif topic_id == "links-nuvem":
         cloud_link_ui(draw, t, safe)
     elif topic_id == "boleto-falso":
-        payment_ui(draw, t, safe)
+        boleto_ui(draw, t, safe)
     elif topic_id == "chaves-acesso":
-        account_ui(draw, t, safe)
+        passkey_ui(draw, t, safe)
     elif topic_id == "celular-aquecendo":
         heat_ui(draw, t, safe)
     elif topic_id == "videochamada-falsa":
