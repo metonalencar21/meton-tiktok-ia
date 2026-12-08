@@ -1,0 +1,559 @@
+{
+  "week": "2026-W52",
+  "profile": "@metonalencar",
+  "timezone": "America/Fortaleza",
+  "status": "planning_only_not_rendered",
+  "topic_bank_total": 28,
+  "used_legacy_topics": 12,
+  "remaining_after_plan": 0,
+  "episodes": [
+    {
+      "id": "2026-W52-sessoes-whatsapp-web",
+      "source_topic_id": "sessoes-whatsapp-web",
+      "title": "WhatsApp Web: encerre sessões que você não reconhece",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "WhatsApp Web: encerre sessões que você não reconhece",
+          "narration": "Uma sessão esquecida em outro computador pode continuar mostrando suas conversas sem tocar no seu celular. Em menos de um minuto, você consegue revisar os aparelhos conectados e cortar acessos estranhos. Faça essa checagem também depois de usar computadores compartilhados.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "ABRA OS APARELHOS CONECTADOS",
+          "narration": "No WhatsApp, entre no menu de aparelhos conectados e observe a lista completa.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "ABRA OS APARELHOS CONECTADOS",
+          "narration": "Confira navegador, sistema e horário de atividade de cada sessão, sem confiar apenas no nome exibido. Abra cada item para comparar os detalhes disponíveis.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "COMPARE COM O QUE VOCÊ USA",
+          "narration": "Lembre quais computadores realmente utiliza em casa ou no trabalho e compare os últimos acessos.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "COMPARE COM O QUE VOCÊ USA",
+          "narration": "Uma sessão ativa em horário ou dispositivo desconhecido merece encerramento, mesmo que pareça antiga. Na dúvida, desconectar é mais seguro do que manter o acesso.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "DESCONECTE O QUE FOR ESTRANHO",
+          "narration": "Toque na sessão suspeita e escolha desconectar; depois atualize a lista para confirmar que ela sumiu.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "DESCONECTE O QUE FOR ESTRANHO",
+          "narration": "Se houver vários acessos duvidosos, encerre todos e conecte novamente somente os aparelhos confiáveis. Observe se alguma sessão reaparece sem sua autorização.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "PROTEJA O PRÓXIMO LOGIN",
+          "narration": "Ative a confirmação em duas etapas e mantenha o celular protegido por bloqueio de tela.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "PROTEJA O PRÓXIMO LOGIN",
+          "narration": "Nunca escaneie um QR Code recebido por mensagem ou exibido por alguém que promete suporte, prêmio ou acesso urgente. O QR de conexão deve ser iniciado por você no serviço oficial.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Revise agora os aparelhos conectados, encerre o que não reconhecer e envie esta dica para quem usa WhatsApp no computador.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W52-mapas-offline-direcao",
+      "source_topic_id": "mapas-offline-direcao",
+      "title": "Baixe o mapa antes de dirigir sem sinal",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Baixe o mapa antes de dirigir sem sinal",
+          "narration": "A rota pode desaparecer justamente quando a estrada fica sem internet. Preparar uma área offline antes de sair ajuda a manter o caminho e reduz decisões apressadas ao volante. Faça o preparo ainda em casa, com bateria e conexão estáveis.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "ESCOLHA A ÁREA DA VIAGEM",
+          "narration": "No aplicativo de mapas, abra a opção de mapas offline e enquadre origem, destino e cidades próximas.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "ESCOLHA A ÁREA DA VIAGEM",
+          "narration": "Inclua uma margem ao redor do trajeto, porque desvios e postos de parada podem ficar fora da rota principal. Observe o tamanho estimado antes de confirmar o download.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "BAIXE PELO WI-FI",
+          "narration": "Faça o download em uma rede confiável antes de sair e espere a conclusão sem fechar o aplicativo.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "BAIXE PELO WI-FI",
+          "narration": "Confira o espaço disponível no aparelho e remova mapas antigos que já não serão usados. Mantenha o aplicativo aberto até aparecer a confirmação de conclusão.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "TESTE ANTES DE PEGAR A ESTRADA",
+          "narration": "Ative o modo avião por alguns instantes e abra o destino para confirmar que o mapa carregou.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "TESTE ANTES DE PEGAR A ESTRADA",
+          "narration": "O GPS pode localizar você sem internet, mas trânsito ao vivo e alguns detalhes dependem de conexão. Volte a conectar antes de sair para receber atualizações disponíveis.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "DEIXE A ROTA PRONTA",
+          "narration": "Defina o destino e inicie a navegação antes de movimentar o veículo.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "DEIXE A ROTA PRONTA",
+          "narration": "Use suporte adequado, mantenha o som das instruções audível e pare em local seguro se precisar alterar o caminho. Não segure o aparelho nem digite enquanto estiver dirigindo.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Antes da próxima viagem, baixe a área completa, teste sem internet e compartilhe o trajeto planejado com quem vai junto.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W52-localizacao-ao-vivo-parar",
+      "source_topic_id": "localizacao-ao-vivo-parar",
+      "title": "Pare a localização ao vivo quando ela não for mais necessária",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Pare a localização ao vivo quando ela não for mais necessária",
+          "narration": "Compartilhar a localização durante um encontro pode ser útil, mas o acesso não precisa continuar depois. Revise quem ainda acompanha seu ponto no mapa e encerre o envio no momento certo. Um contador ativo significa que seu deslocamento ainda está sendo transmitido.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "VEJA OS COMPARTILHAMENTOS ATIVOS",
+          "narration": "Abra a conversa ou o aplicativo de mapas usado para compartilhar e procure a indicação de localização ao vivo.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "VEJA OS COMPARTILHAMENTOS ATIVOS",
+          "narration": "Confira nome, duração restante e conta conectada antes de decidir o que encerrar. Verifique também outras conversas recentes que possam ter envio ativo.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "PARE QUANDO O OBJETIVO TERMINAR",
+          "narration": "Ao chegar ao destino ou concluir o encontro, toque em parar compartilhamento e confirme a ação.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "PARE QUANDO O OBJETIVO TERMINAR",
+          "narration": "Volte à tela anterior para verificar que o contador e o movimento do ponto desapareceram. Fechar apenas o aplicativo pode não encerrar o compartilhamento.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "REVISE A PERMISSÃO DO APLICATIVO",
+          "narration": "Nas configurações do celular, escolha permitir localização somente durante o uso quando isso for suficiente.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "REVISE A PERMISSÃO DO APLICATIVO",
+          "narration": "Evite acesso permanente para aplicativos que não precisam acompanhar seus deslocamentos em segundo plano. Revise ainda a opção de localização precisa para cada finalidade.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "COMPARTILHE PELO TEMPO NECESSÁRIO",
+          "narration": "Quando precisar usar o recurso novamente, selecione a menor duração adequada e apenas pessoas conhecidas.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "COMPARTILHE PELO TEMPO NECESSÁRIO",
+          "narration": "Não publique links de localização em grupos abertos nem envie capturas que revelem endereço residencial. Ao terminar, confirme explicitamente que o envio foi encerrado.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Confira hoje se existe algum compartilhamento ativo, encerre o que perdeu a finalidade e salve esta rotina para repetir depois de cada encontro.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W52-android-antigo-venda",
+      "source_topic_id": "android-antigo-venda",
+      "title": "Vai vender o Android antigo? Prepare sem perder seus dados",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Vai vender o Android antigo? Prepare sem perder seus dados",
+          "narration": "Apagar o celular antes de conferir a transferência pode eliminar fotos e códigos importantes. A ordem segura é copiar, testar no aparelho novo e só então remover contas e restaurar o antigo. Faça tudo com calma antes de entregar ou anunciar o aparelho.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "CONFIRA A TRANSFERÊNCIA",
+          "narration": "No aparelho novo, abra fotos, contatos, arquivos, conversas e aplicativos essenciais em vez de olhar apenas a tela inicial.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "CONFIRA A TRANSFERÊNCIA",
+          "narration": "Verifique também autenticadores, notas e downloads que podem não entrar no backup automático. Compare alguns arquivos antigos para garantir que realmente abrem.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "TESTE CONTAS E RECUPERAÇÃO",
+          "narration": "Entre no e-mail principal e confirme que telefone, senha e métodos de recuperação estão atualizados.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "TESTE CONTAS E RECUPERAÇÃO",
+          "narration": "Garanta acesso aos aplicativos bancários e códigos necessários antes de apagar qualquer informação do celular antigo. Não compartilhe senhas durante a negociação do aparelho.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "REMOVA CONTAS E ACESSÓRIOS",
+          "narration": "Desative recursos de localização do aparelho, retire contas Google e do fabricante e remova cartões de pagamento.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "REMOVA CONTAS E ACESSÓRIOS",
+          "narration": "Ejete chip e cartão de memória, desconecte relógios e confira se nenhuma conta ficou vinculada. Esse cuidado evita bloqueio de ativação para o próximo dono.",
+          "visual_beats": [
+            "presenter_alert",
+            "account_action",
+            "security_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "RESTAURE E CONFIRA A TELA INICIAL",
+          "narration": "Execute a restauração de fábrica pelas configurações e mantenha o aparelho carregado durante o processo.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "RESTAURE E CONFIRA A TELA INICIAL",
+          "narration": "Ao reiniciar, confirme que aparece a tela de configuração inicial e não avance usando sua conta pessoal. Verifique que fotos, mensagens e notificações antigas não aparecem.",
+          "visual_beats": [
+            "presenter_context",
+            "phone_demonstration",
+            "safe_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Use esta ordem como checklist completo: transferir, testar, remover contas, restaurar, conferir a tela inicial e só depois entregar o aparelho.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    }
+  ]
+}

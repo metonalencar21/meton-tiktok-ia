@@ -115,6 +115,14 @@ def choose_presenter(topic_id, beat):
                               "personagem-resolucao.jpg"),
         "videochamada-falsa": ("personagem-ligacao.jpg", "personagem-bloqueio.jpg",
                                "personagem-resolucao.jpg"),
+        "sessoes-whatsapp-web": ("personagem-senhas.jpg", "personagem-bloqueio.jpg",
+                                 "personagem-resolucao.jpg"),
+        "mapas-offline-direcao": ("personagem-mestre.jpg", "personagem-backup.jpg",
+                                  "personagem-resolucao.jpg"),
+        "localizacao-ao-vivo-parar": ("personagem-permissoes.jpg", "personagem-bloqueio.jpg",
+                                      "personagem-resolucao.jpg"),
+        "android-antigo-venda": ("personagem-backup.jpg", "personagem-senhas.jpg",
+                                 "personagem-resolucao.jpg"),
     }
     names = choices.get(topic_id, ("personagem-mestre.jpg",
                                    "personagem-bloqueio.jpg",
@@ -396,6 +404,105 @@ def passkey_ui(draw, t, safe=False):
     pulse(draw, x + width - 73, y + 535, t, GREEN if safe else PINK)
 
 
+def sessions_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "APARELHOS CONECTADOS", 18)
+    devices = (("CHROME • WINDOWS", "AGORA"),
+               ("NAVEGADOR DESCONHECIDO", "ONTEM"),
+               ("COMPUTADOR DE CASA", "2 DIAS"))
+    active = 1 if not safe else -1
+    for i, (name, when) in enumerate(devices):
+        yy = y + 120 + i * 105
+        danger = i == active
+        rr(draw, (x + 35, yy, x + width - 35, yy + 82), 15,
+           (60, 28, 67) if danger else (31, 38, 76),
+           RED if danger else (77, 98, 151), 3 if danger else 2)
+        text(draw, (x + 54, yy + 15), name, 14,
+             YELLOW if danger else WHITE)
+        text(draw, (x + 54, yy + 48),
+             "DESCONECTADO" if safe and i == 1 else when, 13,
+             GREEN if safe and i == 1 else CYAN)
+    rr(draw, (x + 72, y + 466, x + width - 72, y + 522), 18,
+       GREEN if safe else RED)
+    text(draw, (x + 133, y + 483),
+         "LISTA REVISADA" if safe else "DESCONECTAR", 16, NAVY)
+    pulse(draw, x + width - 72, y + 548, t, GREEN if safe else RED)
+
+
+def offline_map_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "MAPA OFFLINE", 21)
+    rr(draw, (x + 35, y + 112, x + width - 35, y + 360), 18,
+       (27, 61, 83), CYAN, 3)
+    for offset in range(5):
+        draw.line((x + 55, y + 155 + offset * 38,
+                   x + width - 55, y + 132 + offset * 45),
+                  fill=(58, 101, 125), width=3)
+    route = [(x + 75, y + 318), (x + 150, y + 252),
+             (x + 245, y + 278), (x + 333, y + 158)]
+    draw.line(route, fill=GREEN if safe else PINK, width=9, joint="curve")
+    pulse(draw, *route[int(t * 1.3) % len(route)], t,
+          GREEN if safe else PINK)
+    progress = 100 if safe else 25 + int((t * 18) % 65)
+    text(draw, (x + 35, y + 397), "ÁREA DA VIAGEM", 15)
+    rr(draw, (x + 35, y + 435, x + width - 35, y + 463), 14,
+       (31, 38, 76), (77, 98, 151), 2)
+    rr(draw, (x + 39, y + 439,
+              x + 39 + int((width - 78) * progress / 100), y + 459), 10,
+       GREEN if safe else CYAN)
+    text(draw, (x + 154, y + 492),
+         "DISPONÍVEL SEM INTERNET" if safe else f"BAIXANDO {progress}%", 14,
+         GREEN if safe else YELLOW)
+
+
+def live_location_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "LOCALIZAÇÃO AO VIVO", 19)
+    rr(draw, (x + 35, y + 112, x + width - 35, y + 345), 18,
+       (27, 61, 83), CYAN, 3)
+    cx = x + 201 + int(45 * math.sin(t * 1.1))
+    cy = y + 215 + int(35 * math.cos(t * .9))
+    draw.line((x + 70, y + 280, x + 165, y + 170,
+               x + 260, y + 270, x + 335, y + 145),
+              fill=(66, 114, 138), width=5)
+    pulse(draw, cx, cy, t, GREEN if safe else PINK)
+    text(draw, (x + 55, y + 305),
+         "ENVIO ENCERRADO" if safe else "15 MIN RESTANTES", 15,
+         GREEN if safe else YELLOW)
+    rr(draw, (x + 65, y + 405, x + width - 65, y + 478), 20,
+       GREEN if safe else RED)
+    text(draw, (x + 128, y + 430),
+         "SEM ACESSO ATIVO" if safe else "PARAR AGORA", 17, NAVY)
+    text(draw, (x + 83, y + 515),
+         "SOMENTE DURANTE O USO" if safe else "REVISE QUEM ACOMPANHA", 15,
+         GREEN if safe else CYAN)
+
+
+def phone_sale_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 55), "PREPARAR PARA VENDA", 19)
+    steps = (("FOTOS E ARQUIVOS", "COPIADOS"),
+             ("CONTAS E CÓDIGOS", "TESTADOS"),
+             ("CONTAS DO APARELHO", "REMOVIDAS"),
+             ("RESTAURAÇÃO", "CONCLUÍDA"))
+    phase = 3 if safe else int(t * .9) % 4
+    for i, (label, result) in enumerate(steps):
+        yy = y + 118 + i * 88
+        done = i <= phase
+        rr(draw, (x + 35, yy, x + width - 35, yy + 67), 14,
+           GREEN if safe and done else (31, 38, 76),
+           GREEN if done else (77, 98, 151), 3 if i == phase else 2)
+        text(draw, (x + 53, yy + 12), label, 14,
+             NAVY if safe and done else WHITE)
+        text(draw, (x + 53, yy + 38), result if done else "PENDENTE", 12,
+             NAVY if safe and done else (GREEN if done else YELLOW))
+        text(draw, (x + width - 78, yy + 20), "✓" if done else "•", 22,
+             NAVY if safe and done else GREEN)
+    text(draw, (x + 72, y + 500),
+         "TELA INICIAL CONFIRMADA" if safe else "SÓ RESTAURE DEPOIS DO TESTE", 14,
+         GREEN if safe else YELLOW)
+
+
 def remote_support_ui(draw, t, safe=False):
     x, y, width, _ = phone(draw)
     text(draw, (x + 35, y + 55), "CONTROLE REMOTO", 21)
@@ -533,6 +640,14 @@ def topic_ui(draw, t, topic_id, heading, safe=False):
         heat_ui(draw, t, safe)
     elif topic_id == "videochamada-falsa":
         video_call_ui(draw, t, safe)
+    elif topic_id == "sessoes-whatsapp-web":
+        sessions_ui(draw, t, safe)
+    elif topic_id == "mapas-offline-direcao":
+        offline_map_ui(draw, t, safe)
+    elif topic_id == "localizacao-ao-vivo-parar":
+        live_location_ui(draw, t, safe)
+    elif topic_id == "android-antigo-venda":
+        phone_sale_ui(draw, t, safe)
     else:
         generic_result(draw, heading, safe)
 
