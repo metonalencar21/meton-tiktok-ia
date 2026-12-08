@@ -1,0 +1,63 @@
+{
+  "week": "2026-W52",
+  "generated_utc": "2026-12-08T11:50:10+00:00",
+  "status": "awaiting_explicit_user_approval",
+  "approval_scope": "four_complete_videos_as_a_single_visual_format",
+  "release_candidate": false,
+  "scheduled": false,
+  "published": false,
+  "videos": [
+    {
+      "id": "2026-W52-sessoes-whatsapp-web",
+      "title": "WhatsApp Web: encerre sessões que você não reconhece",
+      "duration_s": 90.3,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W52/sessoes-whatsapp-web.mp4",
+      "preview": "public/planned-videos/2026-W52/sessoes-whatsapp-web-preview.jpg",
+      "video_sha256": "a460b90b7b9a3bfdd97d3ed52f13ac904a7e02349c3f4db9033a2aa531f05855",
+      "video_bytes": 3179785,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W52-mapas-offline-direcao",
+      "title": "Baixe o mapa antes de dirigir sem sinal",
+      "duration_s": 88.9,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W52/mapas-offline-direcao.mp4",
+      "preview": "public/planned-videos/2026-W52/mapas-offline-direcao-preview.jpg",
+      "video_sha256": "2bc4529082bb5bf6178d7113bd8cf3afc1bf40014f1cca1a0422e74a1a6ad948",
+      "video_bytes": 2859674,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W52-localizacao-ao-vivo-parar",
+      "title": "Pare a localização ao vivo quando ela não for mais necessária",
+      "duration_s": 92.1,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W52/localizacao-ao-vivo-parar.mp4",
+      "preview": "public/planned-videos/2026-W52/localizacao-ao-vivo-parar-preview.jpg",
+      "video_sha256": "b59af0719dbeb76493585c42c469b8519bf7921d136500db347601e59ee4a677",
+      "video_bytes": 3019130,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2026-W52-android-antigo-venda",
+      "title": "Vai vender o Android antigo? Prepare sem perder seus dados",
+      "duration_s": 94.2,
+      "format": "720x1280 H264 AAC 30fps",
+      "video": "public/planned-videos/2026-W52/android-antigo-venda.mp4",
+      "preview": "public/planned-videos/2026-W52/android-antigo-venda-preview.jpg",
+      "video_sha256": "e207be4b7889f6d5a5648b1e0bade8cb472ce056995e8a3b6b9709a92eff1a29",
+      "video_bytes": 3126192,
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    }
+  ]
+}

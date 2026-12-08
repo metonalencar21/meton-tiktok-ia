@@ -1,0 +1,16 @@
+{
+  "id": "2026-W52-android-antigo-venda",
+  "source_topic_id": "android-antigo-venda",
+  "title": "Vai vender o Android antigo? Prepare sem perder seus dados",
+  "file": "public/planned-videos/2026-W52/android-antigo-venda.mp4",
+  "duration_s": 94.2,
+  "scene_count": 10,
+  "visual_beats": 30,
+  "format": "720x1280 H264 AAC 30fps",
+  "visual_style": "HYBRID CGI KEYFRAMES + TOPIC-SPECIFIC ANIMATED UI",
+  "narration": "pt-BR-FranciscaNeural",
+  "approved": false,
+  "scheduled": false,
+  "published": false,
+  "note": "CGI 2.5D sem rig articulado ou lip-sync; revisão visual obrigatória."
+}
