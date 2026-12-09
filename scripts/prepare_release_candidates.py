@@ -16,7 +16,7 @@ import tempfile
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
-CATALOG=ROOT/"public/pilotos/catalogo_hibrido_2026-11-22.json"
+APPROVALS=ROOT/"public/approvals"
 OUT=ROOT/"public/release-candidates"
 MANIFEST=OUT/"semana-atual.json"
 TZ=ZoneInfo("America/Fortaleza")
@@ -35,6 +35,11 @@ def sha256_file(path):
         for block in iter(lambda:handle.read(1024*1024),b""):
             digest.update(block)
     return digest.hexdigest()
+
+def latest_approval_packet():
+    packets=sorted(APPROVALS.glob("20??-W??.json"))
+    require(bool(packets),"Nenhum pacote semanal de aprovação encontrado")
+    return packets[-1]
 
 def validate_approval(catalog):
     require(catalog.get("profile")=="@metonalencar","Perfil divergente")
@@ -73,6 +78,11 @@ def validate_approval(catalog):
         require(source.is_relative_to(ROOT) and source.is_file(),
                 f"{item.get('id')}: MP4 não encontrado")
         require(source.suffix.lower()==".mp4",f"{item.get('id')}: mídia não é MP4")
+        expected_hash=item.get("sha256")
+        require(isinstance(expected_hash,str) and len(expected_hash)==64,
+                f"{item.get('id')}: checksum aprovado ausente")
+        require(sha256_file(source)==expected_hash,
+                f"{item.get('id')}: MP4 mudou depois da revisão")
         require(source not in sources,f"Mídia repetida: {source.name}")
         sources.add(source)
     return videos
@@ -99,7 +109,7 @@ def contact_sheet(movie,target):
     require(target.is_file() and target.stat().st_size>6000,
             f"Folha de contato inválida: {target.name}")
 
-def promote(catalog,dates,dry_run=False):
+def promote(catalog,dates,catalog_path=None,dry_run=False):
     videos=validate_approval(catalog)
     dates=validate_dates(dates)
     if dry_run:return {"status":"ready_to_promote","videos":len(videos)}
@@ -124,8 +134,10 @@ def promote(catalog,dates,dry_run=False):
             "contact_sheet":sheet.relative_to(ROOT).as_posix(),
             "contact_sheet_sha256":sha256_file(sheet)}
         })
+    source_catalog=(catalog_path.relative_to(ROOT).as_posix()
+                    if catalog_path is not None else "self-test")
     document={"profile":"@metonalencar","timezone":"America/Fortaleza",
-              "quality_gate_version":2,"source_catalog":CATALOG.relative_to(ROOT).as_posix(),
+              "quality_gate_version":2,"source_catalog":source_catalog,
               "approval":catalog["approval"],"videos":entries}
     MANIFEST.write_text(json.dumps(document,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     return {"status":"promoted_not_scheduled","manifest":MANIFEST.relative_to(ROOT).as_posix(),
@@ -152,6 +164,7 @@ def self_test():
             movie.touch()
             videos.append({"id":f"video-{i}","title":f"Tema original {i}",
                            "file":movie.relative_to(ROOT).as_posix(),
+                           "sha256":sha256_file(movie),
                            "approved":True,"visual_review":review})
         approved={"profile":"@metonalencar","timezone":"America/Fortaleza",
                   "approved":True,"approval":{"user_approved":True,
@@ -167,14 +180,20 @@ def self_test():
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--catalog",default=str(CATALOG))
+    parser.add_argument("--catalog")
     parser.add_argument("--date",action="append",default=[])
     parser.add_argument("--dry-run",action="store_true")
     parser.add_argument("--self-test",action="store_true")
     args=parser.parse_args()
     if args.self_test:return self_test()
-    catalog=json.loads(Path(args.catalog).read_text(encoding="utf-8"))
-    print(json.dumps(promote(catalog,args.date,args.dry_run),ensure_ascii=False,indent=2))
+    catalog_path=Path(args.catalog) if args.catalog else latest_approval_packet()
+    if not catalog_path.is_absolute():catalog_path=ROOT/catalog_path
+    catalog_path=catalog_path.resolve()
+    require(catalog_path.is_relative_to(ROOT) and catalog_path.is_file(),
+            "Pacote de aprovação inválido ou ausente")
+    catalog=json.loads(catalog_path.read_text(encoding="utf-8"))
+    print(json.dumps(promote(catalog,args.date,catalog_path,args.dry_run),
+                     ensure_ascii=False,indent=2))
 
 if __name__=="__main__":
     try:main()
