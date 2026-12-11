@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import re
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -35,6 +36,12 @@ def sha256_file(path):
         for block in iter(lambda:handle.read(1024*1024),b""):
             digest.update(block)
     return digest.hexdigest()
+
+def release_id(value):
+    normalized=re.sub(r"[^a-z0-9]+","-",str(value).casefold()).strip("-")
+    require(bool(re.fullmatch(r"[a-z0-9-]{5,80}",normalized)),
+            f"ID não pode ser normalizado para o gate: {value}")
+    return normalized
 
 def latest_approval_packet():
     packets=sorted(APPROVALS.glob("20??-W??.json"))
@@ -117,13 +124,14 @@ def promote(catalog,dates,catalog_path=None,dry_run=False):
     entries=[]
     for item,date in zip(videos,dates):
         source=(ROOT/item["file"]).resolve()
-        movie=OUT/f"{item['id']}.mp4"
-        sheet=OUT/f"{item['id']}-contact.jpg"
+        normalized_id=release_id(item["id"])
+        movie=OUT/f"{normalized_id}.mp4"
+        sheet=OUT/f"{normalized_id}-contact.jpg"
         shutil.copy2(source,movie)
         contact_sheet(movie,sheet)
         review=item["visual_review"]
         entries.append({
-          "id":item["id"],"topic":item["title"],
+          "id":normalized_id,"source_id":item["id"],"topic":item["title"],
           "publication_date":date.isoformat(timespec="minutes"),
           "generative_ai_label":True,"auto_publish":True,
           "visual_method":"HYBRID CGI 2.5D + ANIMATED TOPIC-SPECIFIC UI",
@@ -172,6 +180,7 @@ def self_test():
                   "approved_at":"2026-11-26T08:00:00-03:00"},"videos":videos}
         result=promote(approved,dates,dry_run=True)
         assert result=={"status":"ready_to_promote","videos":4}
+        assert release_id("2026-W52-Tema Original") == "2026-w52-tema-original"
         approved["videos"][3]["file"]=approved["videos"][2]["file"]
         try:validate_approval(approved)
         except ApprovalError:pass
