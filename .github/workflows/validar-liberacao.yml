@@ -23,6 +23,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Instalar FFmpeg para examinar MP4s
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
       - name: Testar regras de seguranca
         run: |
           python scripts/validate_release_gate.py --self-test
@@ -31,11 +35,6 @@ jobs:
           python scripts/build_metricool_handoff.py --self-test
           python scripts/plan_hybrid_week.py --self-test
           python scripts/rehearse_w52_release.py
-      - name: Instalar FFmpeg para examinar MP4s
-        if: hashFiles('public/release-candidates/semana-atual.json') != ''
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
       - name: Testar quatro videos finais, se existirem
         shell: bash
         run: |
