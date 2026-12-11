@@ -37,3 +37,16 @@ python scripts/rehearse_w52_release.py
 
 O resultado esperado é `passed_not_approved_not_scheduled`. Passar no ensaio
 não equivale a aprovação visual do usuário e não é publicação no TikTok.
+
+## Evidência executada
+
+- Implementação: commit `eeb469377f9d830a34eab52f1b40a82e3fc15130`.
+- Correção da ordem de instalação do FFmpeg: commit
+  `f853bf2cb87732660e12271d987b5470d9becdc3`.
+- GitHub Actions `48779580317`: concluído com sucesso em 11/12/2026.
+- Os quatro relatórios técnicos confirmaram 720×1280, H.264/AAC, 30 fps,
+  durações de 88,9 a 94,2 s e maior trecho quase estático de 2,0 a 2,5 s.
+- Preflight Metricool simulado: quatro posts íntegros; nenhum envio realizado.
+- Consulta externa em 11/12/2026: nenhuma postagem futura no Metricool entre
+  11/12/2026 e 11/01/2027; perfil `metonalencar` e fuso
+  `America/Fortaleza` confirmados.
