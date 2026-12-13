@@ -48,7 +48,7 @@ def latest_approval_packet():
     require(bool(packets),"Nenhum pacote semanal de aprovação encontrado")
     return packets[-1]
 
-def validate_approval(catalog):
+def validate_approval(catalog,allow_rehearsal=False):
     require(catalog.get("profile")=="@metonalencar","Perfil divergente")
     require(catalog.get("timezone")=="America/Fortaleza","Fuso divergente")
     require(catalog.get("approved") is True,"Sem aprovação explícita do formato")
@@ -57,6 +57,13 @@ def validate_approval(catalog):
     require(approval.get("user_approved") is True,"Usuário não aprovou os quatro MP4s")
     require(approval.get("scope")=="four_complete_hybrid_videos",
             "Escopo de aprovação não cobre os quatro vídeos completos")
+    expected_source=("rehearsal_only_not_user_approval" if allow_rehearsal
+                     else "explicit_user_message")
+    require(approval.get("source")==expected_source,
+            "Origem da aprovação explícita ausente ou inválida")
+    evidence_ref=approval.get("evidence_ref")
+    require(isinstance(evidence_ref,str) and len(evidence_ref.strip())>=8,
+            "Referência verificável da aprovação ausente")
     require(isinstance(approval.get("approved_at"),str),"Data de aprovação ausente")
     try:datetime.fromisoformat(approval["approved_at"])
     except ValueError as exc:raise ApprovalError("Data de aprovação inválida") from exc
@@ -177,7 +184,9 @@ def self_test():
         approved={"profile":"@metonalencar","timezone":"America/Fortaleza",
                   "approved":True,"approval":{"user_approved":True,
                   "scope":"four_complete_hybrid_videos",
-                  "approved_at":"2026-11-26T08:00:00-03:00"},"videos":videos}
+                  "approved_at":"2026-11-26T08:00:00-03:00",
+                  "source":"explicit_user_message",
+                  "evidence_ref":"self-test-approval"},"videos":videos}
         result=promote(approved,dates,dry_run=True)
         assert result=={"status":"ready_to_promote","videos":4}
         assert release_id("2026-W52-Tema Original") == "2026-w52-tema-original"

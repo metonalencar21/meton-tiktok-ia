@@ -8,7 +8,8 @@
     "user_approved": false,
     "scope": "four_complete_hybrid_videos",
     "approved_at": null,
-    "source": "awaiting_explicit_user_message"
+    "source": "awaiting_explicit_user_message",
+    "evidence_ref": null
   },
   "videos": [
     {

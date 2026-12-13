@@ -45,10 +45,11 @@ def rehearse():
         "user_approved": True,
         "approved_at": datetime.now(TZ).isoformat(timespec="seconds"),
         "source": "rehearsal_only_not_user_approval",
+        "evidence_ref": "in-memory-rehearsal",
     })
     for video in simulated["videos"]:
         video["approved"] = True
-    videos = validate_approval(simulated)
+    videos = validate_approval(simulated, allow_rehearsal=True)
 
     entries = []
     for video, slot in zip(videos, SLOTS):
@@ -75,7 +76,7 @@ def rehearse():
         "quality_gate_version": 2, "approval": simulated["approval"],
         "videos": entries,
     }
-    reports = check_manifest(manifest, technical=True)
+    reports = check_manifest(manifest, technical=True, allow_rehearsal=True)
     topics = json.loads(TOPICS.read_text(encoding="utf-8"))
     handoff = build(manifest, topics)
     preflight = validate_handoff(manifest, handoff)

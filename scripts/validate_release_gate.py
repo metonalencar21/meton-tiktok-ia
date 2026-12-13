@@ -100,7 +100,7 @@ def analyze_video(file):
             "fps":round(fps,2),"near_static_ratio":round(static_ratio,3),
             "longest_near_static_s":round(longest_static_s,1)}
 
-def check_manifest(doc, technical=True, now=None):
+def check_manifest(doc, technical=True, now=None, allow_rehearsal=False):
     assert_true(isinstance(doc,dict),"Manifesto deve ser objeto JSON")
     assert_true(doc.get("profile")=="@metonalencar","Perfil TikTok diferente do autorizado")
     assert_true(doc.get("timezone")=="America/Fortaleza","Fuso de publicação incorreto")
@@ -112,6 +112,13 @@ def check_manifest(doc, technical=True, now=None):
                 "Usuário ainda não aprovou os quatro vídeos completos")
     assert_true(approval.get("scope")=="four_complete_hybrid_videos",
                 "Aprovação não cobre os quatro vídeos híbridos completos")
+    expected_source=("rehearsal_only_not_user_approval" if allow_rehearsal
+                     else "explicit_user_message")
+    assert_true(approval.get("source")==expected_source,
+                "Origem da aprovação explícita ausente ou inválida")
+    evidence_ref=approval.get("evidence_ref")
+    assert_true(isinstance(evidence_ref,str) and len(evidence_ref.strip())>=8,
+                "Referência verificável da aprovação ausente")
     raw_approval=approval.get("approved_at")
     assert_true(isinstance(raw_approval,str),"Data da aprovação explícita ausente")
     try:approved_at=datetime.fromisoformat(raw_approval)
@@ -229,7 +236,9 @@ def self_test():
         approved={"profile":"@metonalencar","timezone":"America/Fortaleza",
                   "quality_gate_version":2,"approval":{"user_approved":True,
                   "scope":"four_complete_hybrid_videos",
-                  "approved_at":"2026-11-28T08:00:00-03:00"},"videos":videos}
+                  "approved_at":"2026-11-28T08:00:00-03:00",
+                  "source":"explicit_user_message",
+                  "evidence_ref":"self-test-approval"},"videos":videos}
         assert check_manifest(approved,technical=False,now=now)==[]
         with (ROOT/videos[0]["file"]).open("ab") as handle:
             handle.write(b"altered-content")
