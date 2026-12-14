@@ -5,7 +5,7 @@ A aprovação existe somente na cópia em memória. O arquivo oficial permanece
 imutável e bloqueado até uma mensagem explícita do usuário sobre os 4 MP4s.
 """
 from copy import deepcopy
-from datetime import datetime
+from datetime import date, datetime
 import json
 from pathlib import Path
 import sys
@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 from build_metricool_handoff import build
 from prepare_release_candidates import (PASS_KEYS, release_id, sha256_file,
                                         validate_approval)
+from plan_release_slots import publication_slots
 from validate_release_gate import GateError
 from validate_metricool_handoff import validate as validate_handoff
 from validate_release_gate import check_manifest
@@ -22,9 +23,6 @@ ROOT = Path(__file__).resolve().parents[1]
 PACKET = ROOT / "public/approvals/2026-W52.json"
 TOPICS = ROOT / "topics.json"
 TZ = ZoneInfo("America/Fortaleza")
-SLOTS = ("2026-12-22T18:00", "2026-12-24T10:00",
-         "2026-12-26T10:00", "2026-12-27T18:00")
-
 
 def require(condition, message):
     if not condition:
@@ -51,8 +49,9 @@ def rehearse():
         video["approved"] = True
     videos = validate_approval(simulated, allow_rehearsal=True)
 
+    slots = publication_slots(datetime.now(TZ), date(2026, 12, 21))
     entries = []
-    for video, slot in zip(videos, SLOTS):
+    for video, slot in zip(videos, slots):
         movie = ROOT / video["file"]
         preview = movie.with_name(movie.stem + "-preview.jpg")
         require(preview.is_file(), f"Preview ausente: {preview.name}")
@@ -88,7 +87,7 @@ def rehearse():
     return {
         "rehearsal": "passed_not_approved_not_scheduled",
         "approval_packet_unchanged": True,
-        "slots_preserved": list(SLOTS),
+        "slots_preserved": list(slots),
         "technical_reports": reports,
         "metricool_preflight": preflight,
     }
