@@ -16,3 +16,11 @@ obrigatória imediatamente antes do primeiro envio.
 
 O script não chama o Metricool, não agenda e não publica. Cada retorno real de
 agendamento continuará exigindo confirmação individual.
+
+## Evidências executadas
+
+- Commit: `b81e786c5470ac03c44ddcb0ba378152b017c582`.
+- GitHub Actions: `49535764306`, concluído com sucesso em 15/12/2026.
+- Self-test bloqueou duplicata e cota inferior a quatro.
+- Consulta real em 15/12/2026: perfil e fuso corretos, agenda vazia até
+  15/01/2027; cota não declarada pelo conector e, portanto, não presumida.
