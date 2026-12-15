@@ -13,6 +13,7 @@ on:
       - 'scripts/validate_review_packet.py'
       - 'scripts/plan_hybrid_week.py'
       - 'scripts/plan_release_slots.py'
+      - 'scripts/preflight_metricool_submission.py'
       - 'public/approvals/**'
       - 'public/planned-videos/2026-W52/review.*'
       - 'public/planned-videos/2026-W52/REVIEW.md'
@@ -40,6 +41,7 @@ jobs:
           python scripts/build_metricool_handoff.py --self-test
           python scripts/plan_hybrid_week.py --self-test
           python scripts/plan_release_slots.py --self-test
+          python scripts/preflight_metricool_submission.py --self-test
           python scripts/validate_review_packet.py --week 2026-W52
           python scripts/rehearse_w52_release.py
       - name: Testar quatro videos finais, se existirem
