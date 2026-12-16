@@ -1,0 +1,22 @@
+name: Validar métricas reais TikTok
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/validate_metrics_snapshot.py'
+      - 'public/metrics/**'
+      - '.github/workflows/validar-metricas.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validar-sem-inventar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python scripts/validate_metrics_snapshot.py --self-test
+          python scripts/validate_metrics_snapshot.py --snapshot public/metrics/tiktok-2026-12-16.json
