@@ -37,3 +37,9 @@ Manter nos novos híbridos: risco claro no início, ação prática demonstrada 
 celular e confirmação visual do resultado. W52 já reduz a duração para 88,9–94,2
 segundos e usa interfaces específicas por tema. Nenhuma retenção foi inventada
 para justificar novas decisões.
+
+## Evidências executadas
+
+- Commit: `43d027b96e8dd485b977acc0cf0380b64aa1c2f4`.
+- GitHub Actions: `49792229309`, concluído com sucesso em 16/12/2026.
+- Agenda Metricool consultada em 16/12/2026: nenhum post futuro até 16/01/2027.
