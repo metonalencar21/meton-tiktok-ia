@@ -670,5 +670,138 @@
       ]
     ],
     "cta": "Use esta ordem como checklist completo: transferir, testar, remover contas, restaurar, conferir a tela inicial e só depois entregar o aparelho."
+  },
+  {
+    "id": "protecao-roubo-android",
+    "title": "Ative a proteção contra roubo antes de precisar",
+    "hook": "O recurso que bloqueia o celular durante um furto precisa estar preparado antes de o aparelho desaparecer. Em poucos minutos, você pode conferir bloqueio por detecção, bloqueio off-line e bloqueio remoto — se o modelo oferecer essas opções.",
+    "tips": [
+      [
+        "CONFIRA SE O APARELHO É COMPATÍVEL",
+        "Abra Configurações, entre em Google, Todos os serviços e Proteção contra roubo. Alguns recursos exigem Android mais recente, bloqueio de tela e podem variar conforme o fabricante. Se uma opção estiver indisponível, não force nem instale aplicativos que prometem substituí-la."
+      ],
+      [
+        "ATIVE OS BLOQUEIOS DISPONÍVEIS",
+        "Ligue a detecção de roubo, o bloqueio de dispositivo off-line e o bloqueio após falhas de autenticação quando aparecerem no seu aparelho. Leia a descrição de cada controle antes de ativar. Depois, confirme que o PIN ou a senha da tela é forte e conhecido apenas por você."
+      ],
+      [
+        "PREPARE O BLOQUEIO REMOTO",
+        "Na mesma área, configure o Bloqueio remoto com um número de telefone verificado e, se disponível, uma pergunta de segurança. O recurso também depende do Localizador e da conexão do aparelho. Faça a configuração agora, sem esperar uma emergência."
+      ],
+      [
+        "SAIBA O CAMINHO DE EMERGÊNCIA",
+        "Se o celular sumir, use outro aparelho para acessar android.com/lock e solicitar o bloqueio. Para localizar, proteger ou apagar dados, entre no Localizador com sua conta. Não tente recuperar pessoalmente um aparelho em situação de risco; procure as autoridades e a operadora."
+      ]
+    ],
+    "cta": "Abra hoje a Proteção contra roubo, ative apenas os recursos compatíveis e deixe o caminho de bloqueio remoto anotado em local seguro.",
+    "sources": [
+      "https://support.google.com/android/answer/15146908?hl=pt-BR"
+    ],
+    "visual_direction": [
+      "presenter_grab_warning",
+      "theft_protection_toggles",
+      "offline_lock_transition",
+      "remote_lock_browser_confirmation"
+    ]
+  },
+  {
+    "id": "painel-privacidade-android",
+    "title": "Descubra quais apps usaram câmera, microfone e localização",
+    "hook": "Um ponto verde ou um acesso inesperado pode ser investigado pelo Painel de privacidade. Ele mostra quais aplicativos usaram permissões sensíveis e em que momento, para você decidir o que ainda faz sentido.",
+    "tips": [
+      [
+        "ABRA O PAINEL DE PRIVACIDADE",
+        "Em Configurações, procure Segurança e privacidade ou Privacidade e abra o Painel de privacidade. O caminho e o período exibido variam conforme a versão do Android. Não confunda a lista de aplicativos instalados com a linha do tempo de acessos."
+      ],
+      [
+        "ESCOLHA UMA PERMISSÃO SENSÍVEL",
+        "Toque em câmera, microfone ou localização e percorra a linha do tempo. Compare o horário de cada acesso com o momento em que você realmente usou o aplicativo. Um acesso recente não prova abuso, mas merece contexto antes de ser ignorado."
+      ],
+      [
+        "REVEJA O APLICATIVO",
+        "Abra o item que você não reconhece e confira para que o aplicativo serve. Se a permissão não for necessária, escolha permitir apenas durante o uso, perguntar sempre ou não permitir, conforme as opções oferecidas. Mudanças podem limitar funções legítimas, então teste depois."
+      ],
+      [
+        "CONFIRME O RESULTADO",
+        "Volte ao painel e verifique se a configuração foi atualizada. Use normalmente o aplicativo e observe se ele pede acesso novamente com uma explicação coerente. Se o comportamento continuar estranho, atualize, remova ou procure suporte oficial antes de conceder acesso permanente."
+      ]
+    ],
+    "cta": "Revise hoje a linha do tempo de câmera, microfone e localização e ajuste somente os acessos que você consegue justificar.",
+    "sources": [
+      "https://support.google.com/android/answer/13530434?hl=pt-BR",
+      "https://support.google.com/android/answer/9431959?hl=pt-BR"
+    ],
+    "visual_direction": [
+      "presenter_green_dot_alert",
+      "privacy_dashboard_timeline",
+      "permission_choice_sheet",
+      "timeline_after_change"
+    ]
+  },
+  {
+    "id": "notificacoes-tela-bloqueio",
+    "title": "Esconda conteúdo sensível da tela bloqueada",
+    "hook": "Uma mensagem pode revelar código, conversa ou compra sem que ninguém desbloqueie o celular. Ajustar a tela bloqueada reduz essa exposição e ainda mantém o aviso de que existe uma notificação.",
+    "tips": [
+      [
+        "TESTE O QUE APARECE AGORA",
+        "Bloqueie o aparelho e peça que alguém de confiança envie uma mensagem de teste sem incluir dados reais. Observe se nome, texto e código ficam legíveis. Faça o teste em local privado e apague a mensagem depois."
+      ],
+      [
+        "ABRA AS OPÇÕES DA TELA BLOQUEADA",
+        "Em Configurações, entre em Notificações e procure Notificações na tela de bloqueio. Os nomes variam entre fabricantes. Identifique a opção de mostrar conteúdo sensível, ocultar conteúdo ou exibir apenas ícones."
+      ],
+      [
+        "ESCOLHA O NÍVEL ADEQUADO",
+        "Desative a exibição de conteúdo sensível ou selecione o modo que oculta detalhes até o desbloqueio. Se o sistema permitir ajustes por aplicativo, priorize mensagens, bancos, e-mail e autenticadores. Não desligue alertas importantes sem entender a consequência."
+      ],
+      [
+        "REPITA O TESTE",
+        "Bloqueie novamente o celular e envie outra mensagem de teste. Confirme que o aviso aparece sem expor o conteúdo. Revise também relógios conectados e telas externas, porque eles podem ter configurações próprias de pré-visualização."
+      ]
+    ],
+    "cta": "Faça agora o teste antes e depois e deixe códigos e mensagens protegidos até o desbloqueio.",
+    "sources": [
+      "https://support.google.com/android/answer/9079661?hl=pt-BR"
+    ],
+    "visual_direction": [
+      "lockscreen_message_exposure",
+      "notification_privacy_setting",
+      "redacted_notification_transition",
+      "wearable_preview_check"
+    ]
+  },
+  {
+    "id": "verificacao-play-protect",
+    "title": "Confira se o Play Protect está verificando seus apps",
+    "hook": "O Android pode analisar aplicativos em busca de comportamento nocivo, inclusive alguns instalados fora da loja. Vale conferir se a verificação está ativa e entender o resultado, sem confiar em aplicativos que prometem limpeza milagrosa.",
+    "tips": [
+      [
+        "ABRA O PLAY PROTECT",
+        "Na Play Store, toque na foto do perfil e abra Play Protect. Observe a data da última verificação e os aplicativos analisados. Um resultado sem alertas descreve aquela checagem; não transforma qualquer download futuro em seguro."
+      ],
+      [
+        "MANTENHA A VERIFICAÇÃO ATIVA",
+        "Abra as configurações do Play Protect e confirme a opção de verificar aplicativos. O recurso costuma vir ativado e o Google recomenda mantê-lo assim. Evite desativar a proteção para instalar um aplicativo que está sendo bloqueado."
+      ],
+      [
+        "ANALISE O ALERTA ANTES DE AGIR",
+        "Se aparecer um aviso, leia qual aplicativo foi identificado e a ação sugerida. Não procure versões alternativas em links enviados por desconhecidos. Atualize ou remova o aplicativo pelo caminho oficial e preserve capturas do alerta se precisar de suporte."
+      ],
+      [
+        "REVISE A ORIGEM DOS APLICATIVOS",
+        "Prefira a loja oficial e verifique desenvolvedor, avaliações e permissões antes de instalar. O Play Protect também pode examinar aplicativos de outras fontes, mas isso não elimina o risco. Remova arquivos de instalação que você não precisa mais."
+      ]
+    ],
+    "cta": "Abra o Play Protect, confira a última verificação e mantenha a análise de aplicativos ativada.",
+    "sources": [
+      "https://support.google.com/android/answer/2812853?hl=pt-BR"
+    ],
+    "visual_direction": [
+      "suspicious_app_prompt",
+      "play_protect_scan_animation",
+      "warning_action_sheet",
+      "clean_scan_confirmation"
+    ]
   }
 ]

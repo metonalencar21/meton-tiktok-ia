@@ -57,6 +57,34 @@ def split_tip(text):
 
 
 def visual_kind(topic_id, heading, index):
+    specific = {
+        "sessoes-whatsapp-web": (
+            "presenter_session_alert", "linked_devices_scroll",
+            "session_logout_confirmation"),
+        "mapas-offline-direcao": (
+            "presenter_trip_planning", "offline_map_area_download",
+            "route_offline_test"),
+        "localizacao-ao-vivo-parar": (
+            "presenter_location_alert", "live_share_timer_stop",
+            "permission_review_confirmation"),
+        "android-antigo-venda": (
+            "presenter_handoff_checklist", "transfer_accounts_reset_steps",
+            "setup_screen_confirmation"),
+        "protecao-roubo-android": (
+            "presenter_grab_warning", "theft_protection_toggles",
+            "remote_lock_confirmation"),
+        "painel-privacidade-android": (
+            "presenter_green_dot_alert", "privacy_dashboard_timeline",
+            "permission_change_confirmation"),
+        "notificacoes-tela-bloqueio": (
+            "lockscreen_message_exposure", "sensitive_content_toggle",
+            "redacted_notification_result"),
+        "verificacao-play-protect": (
+            "suspicious_app_prompt", "play_protect_scan_animation",
+            "scan_result_and_action"),
+    }
+    if topic_id in specific:
+        return specific[topic_id][index]
     text = (topic_id + " " + heading).casefold()
     if any(word in text for word in ("pix", "boleto", "compra", "pagamento")):
         return ("presenter_alert", "payment_check", "safe_result")[index]
@@ -127,10 +155,10 @@ def build_plan(topics, week, used=None):
             "Banco não tem quatro pautas inéditas; ampliar topics.json")
     serial = (year - BASE_YEAR) * 53 + week_number - BASE_WEEK
     require(serial >= 0, "Semana anterior ao início da rotação híbrida")
-    start = serial * 4
-    require(start + 4 <= len(available),
-            "Rotação inédita esgotada; adicionar novas pautas antes de repetir")
-    selected = available[start:start + 4]
+    # used_topic_ids já remove tudo que foi renderizado. Aplicar também um
+    # deslocamento por semana pulava o banco duas vezes e bloqueava a virada
+    # do ano mesmo com quatro pautas inéditas disponíveis.
+    selected = available[:4]
     episodes = []
     for item in selected:
         scenes = storyboard(item)
@@ -154,7 +182,7 @@ def build_plan(topics, week, used=None):
         "status": "planning_only_not_rendered",
         "topic_bank_total": len(topics),
         "used_legacy_topics": len(used),
-        "remaining_after_plan": len(available) - start - 4,
+        "remaining_after_plan": len(available) - 4,
         "episodes": episodes,
     }
     validate_plan(document, used)
@@ -204,11 +232,12 @@ def self_test():
     plan = build_plan(sample, "2026-W49", used=set())
     assert len(plan["episodes"]) == 4
     assert all(len(item["scenes"]) == 10 for item in plan["episodes"])
-    plan2 = build_plan(sample, "2026-W50", used=set())
-    assert {x["source_topic_id"] for x in plan["episodes"]}.isdisjoint(
+    first_topics = {x["source_topic_id"] for x in plan["episodes"]}
+    plan2 = build_plan(sample, "2026-W50", used=first_topics)
+    assert first_topics.isdisjoint(
         {x["source_topic_id"] for x in plan2["episodes"]})
     try:
-        build_plan(sample[:4], "2026-W50", used=set())
+        build_plan(sample[:4], "2026-W50", used=first_topics)
     except PlanError:
         pass
     else:
