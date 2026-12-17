@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 import re
 import sys
+import tempfile
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -236,6 +237,19 @@ def self_test():
                      for tip in range(4)],
             "cta": "Salve esta orientação para revisar depois.",
         })
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_root = Path(tmp)
+        videos = tmp_root / "videos" / "2026-W48"
+        planned = tmp_root / "planned" / "2026-W49"
+        videos.mkdir(parents=True)
+        planned.mkdir(parents=True)
+        (videos / "tema-video.mp4").write_bytes(b"test")
+        (planned / "tema-planejado.json").write_text("{}", encoding="utf-8")
+        (planned / "catalog.json").write_text("{}", encoding="utf-8")
+        (planned / "review.json").write_text("{}", encoding="utf-8")
+        detected = used_topic_ids(tmp_root / "videos", tmp_root / "planned")
+        assert detected == {"tema-video", "tema-planejado"}
+
     plan = build_plan(sample, "2026-W49", used=set())
     assert len(plan["episodes"]) == 4
     assert all(len(item["scenes"]) == 10 for item in plan["episodes"])
