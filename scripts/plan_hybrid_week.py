@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = ROOT / "topics.json"
 VIDEOS = ROOT / "public/videos"
+PLANNED_VIDEOS = ROOT / "public/planned-videos"
 TZ = ZoneInfo("America/Fortaleza")
 BASE_YEAR = 2026
 BASE_WEEK = 49
@@ -39,10 +40,16 @@ def parse_week(value):
     return year, week
 
 
-def used_topic_ids(videos_dir=VIDEOS):
-    if not videos_dir.exists():
-        return set()
-    return {path.stem for path in videos_dir.glob("*/*.mp4")}
+def used_topic_ids(videos_dir=VIDEOS, planned_dir=PLANNED_VIDEOS):
+    used = set()
+    if videos_dir.exists():
+        used.update(path.stem for path in videos_dir.glob("*/*.mp4"))
+    if planned_dir.exists():
+        used.update(
+            path.stem for path in planned_dir.glob("*/*.json")
+            if path.stem not in {"catalog", "review"}
+        )
+    return used
 
 
 def split_tip(text):
