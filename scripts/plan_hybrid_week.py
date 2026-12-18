@@ -41,7 +41,8 @@ def parse_week(value):
     return year, week
 
 
-def used_topic_ids(videos_dir=VIDEOS, planned_dir=PLANNED_VIDEOS):
+def used_topic_ids(videos_dir=VIDEOS, planned_dir=PLANNED_VIDEOS,
+                   ignore_week=None):
     used = set()
     if videos_dir.exists():
         used.update(path.stem for path in videos_dir.glob("*/*.mp4"))
@@ -49,6 +50,7 @@ def used_topic_ids(videos_dir=VIDEOS, planned_dir=PLANNED_VIDEOS):
         used.update(
             path.stem for path in planned_dir.glob("*/*.json")
             if path.stem not in {"catalog", "review"}
+            and path.parent.name != ignore_week
         )
     return used
 
@@ -154,7 +156,7 @@ def storyboard(topic):
 
 def build_plan(topics, week, used=None):
     year, week_number = parse_week(week)
-    used = set(used if used is not None else used_topic_ids())
+    used = set(used if used is not None else used_topic_ids(ignore_week=week))
     ids = [item.get("id") for item in topics]
     require(len(ids) == len(set(ids)) and None not in ids,
             "Banco contém IDs ausentes ou repetidos")
@@ -249,6 +251,10 @@ def self_test():
         (planned / "review.json").write_text("{}", encoding="utf-8")
         detected = used_topic_ids(tmp_root / "videos", tmp_root / "planned")
         assert detected == {"tema-video", "tema-planejado"}
+        same_week = used_topic_ids(
+            tmp_root / "videos", tmp_root / "planned",
+            ignore_week="2026-W49")
+        assert same_week == {"tema-video"}
 
     plan = build_plan(sample, "2026-W49", used=set())
     assert len(plan["episodes"]) == 4
