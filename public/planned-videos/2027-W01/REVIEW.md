@@ -10,7 +10,7 @@ Assista aos quatro arquivos completos. A aprovação deve abranger o formato vis
 
 ![Folha de contato de Ative a proteção contra roubo antes de precisar](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2027-W01/protecao-roubo-android-preview.jpg?raw=1)
 
-SHA-256: `ef3654a98694367ec9851a8a4c2b7d3fb9f595bd9b59a8802fb85b3263195f21`
+SHA-256: `eafd5a55df9d8544389132c5c633db3fa9a7ae87b3fa266d9882edcaf953dcb0`
 
 ## 2. Descubra quais apps usaram câmera, microfone e localização
 
@@ -18,7 +18,7 @@ SHA-256: `ef3654a98694367ec9851a8a4c2b7d3fb9f595bd9b59a8802fb85b3263195f21`
 
 ![Folha de contato de Descubra quais apps usaram câmera, microfone e localização](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2027-W01/painel-privacidade-android-preview.jpg?raw=1)
 
-SHA-256: `1d4b0e5bb0bc864c58271b5e3feb9ca40e307a0617c0e4a173e5494b4820397e`
+SHA-256: `ae65674019f72e1c174f7769854e9883a730910f57480bdbaf421a4052186b9d`
 
 ## 3. Esconda conteúdo sensível da tela bloqueada
 
@@ -26,7 +26,7 @@ SHA-256: `1d4b0e5bb0bc864c58271b5e3feb9ca40e307a0617c0e4a173e5494b4820397e`
 
 ![Folha de contato de Esconda conteúdo sensível da tela bloqueada](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2027-W01/notificacoes-tela-bloqueio-preview.jpg?raw=1)
 
-SHA-256: `0b0119cb4eba019a1c8c92feb40aa32d66fdf0c0fac3c10889d5ce53b97ad726`
+SHA-256: `73d5275ac92210bfb4956e2751ed4e44211f1a607b889f016b669ff9d5541186`
 
 ## 4. Confira se o Play Protect está verificando seus apps
 
@@ -34,7 +34,7 @@ SHA-256: `0b0119cb4eba019a1c8c92feb40aa32d66fdf0c0fac3c10889d5ce53b97ad726`
 
 ![Folha de contato de Confira se o Play Protect está verificando seus apps](https://github.com/metonalencar21/meton-tiktok-ia/blob/main/public/planned-videos/2027-W01/verificacao-play-protect-preview.jpg?raw=1)
 
-SHA-256: `9e644d94210ce81f9cb4cd94a061c290cb7da69f2ed2fbdf30382fa4fec584ae`
+SHA-256: `465f4fa80de9aa6ce8d2064d02c1a5271ba6cbefc8c908fabec09cc7d2a71a36`
 
 ## Gate
 
