@@ -1,0 +1,16 @@
+{
+  "id": "2027-W01-protecao-roubo-android",
+  "source_topic_id": "protecao-roubo-android",
+  "title": "Ative a proteção contra roubo antes de precisar",
+  "file": "public/planned-videos/2027-W01/protecao-roubo-android.mp4",
+  "duration_s": 91.7,
+  "scene_count": 10,
+  "visual_beats": 30,
+  "format": "720x1280 H264 AAC 30fps",
+  "visual_style": "HYBRID CGI KEYFRAMES + TOPIC-SPECIFIC ANIMATED UI",
+  "narration": "pt-BR-FranciscaNeural",
+  "approved": false,
+  "scheduled": false,
+  "published": false,
+  "note": "CGI 2.5D sem rig articulado ou lip-sync; revisão visual obrigatória."
+}
