@@ -1,0 +1,559 @@
+{
+  "week": "2027-W01",
+  "profile": "@metonalencar",
+  "timezone": "America/Fortaleza",
+  "status": "planning_only_not_rendered",
+  "topic_bank_total": 32,
+  "used_legacy_topics": 28,
+  "remaining_after_plan": 0,
+  "episodes": [
+    {
+      "id": "2027-W01-protecao-roubo-android",
+      "source_topic_id": "protecao-roubo-android",
+      "title": "Ative a proteção contra roubo antes de precisar",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Ative a proteção contra roubo antes de precisar",
+          "narration": "O recurso que bloqueia o celular durante um furto precisa estar preparado antes de o aparelho desaparecer. Em poucos minutos, você pode conferir bloqueio por detecção, bloqueio off-line e bloqueio remoto — se o modelo oferecer essas opções.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "CONFIRA SE O APARELHO É COMPATÍVEL",
+          "narration": "Abra Configurações, entre em Google, Todos os serviços e Proteção contra roubo.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "CONFIRA SE O APARELHO É COMPATÍVEL",
+          "narration": "Alguns recursos exigem Android mais recente, bloqueio de tela e podem variar conforme o fabricante. Se uma opção estiver indisponível, não force nem instale aplicativos que prometem substituí-la.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "ATIVE OS BLOQUEIOS DISPONÍVEIS",
+          "narration": "Ligue a detecção de roubo, o bloqueio de dispositivo off-line e o bloqueio após falhas de autenticação quando aparecerem no seu aparelho.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "ATIVE OS BLOQUEIOS DISPONÍVEIS",
+          "narration": "Leia a descrição de cada controle antes de ativar. Depois, confirme que o PIN ou a senha da tela é forte e conhecido apenas por você.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "PREPARE O BLOQUEIO REMOTO",
+          "narration": "Na mesma área, configure o Bloqueio remoto com um número de telefone verificado e, se disponível, uma pergunta de segurança.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "PREPARE O BLOQUEIO REMOTO",
+          "narration": "O recurso também depende do Localizador e da conexão do aparelho. Faça a configuração agora, sem esperar uma emergência.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "SAIBA O CAMINHO DE EMERGÊNCIA",
+          "narration": "Se o celular sumir, use outro aparelho para acessar android.com/lock e solicitar o bloqueio.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "SAIBA O CAMINHO DE EMERGÊNCIA",
+          "narration": "Para localizar, proteger ou apagar dados, entre no Localizador com sua conta. Não tente recuperar pessoalmente um aparelho em situação de risco; procure as autoridades e a operadora.",
+          "visual_beats": [
+            "presenter_grab_warning",
+            "theft_protection_toggles",
+            "remote_lock_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Abra hoje a Proteção contra roubo, ative apenas os recursos compatíveis e deixe o caminho de bloqueio remoto anotado em local seguro.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2027-W01-painel-privacidade-android",
+      "source_topic_id": "painel-privacidade-android",
+      "title": "Descubra quais apps usaram câmera, microfone e localização",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Descubra quais apps usaram câmera, microfone e localização",
+          "narration": "Um ponto verde ou um acesso inesperado pode ser investigado pelo Painel de privacidade. Ele mostra quais aplicativos usaram permissões sensíveis e em que momento, para você decidir o que ainda faz sentido.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "ABRA O PAINEL DE PRIVACIDADE",
+          "narration": "Em Configurações, procure Segurança e privacidade ou Privacidade e abra o Painel de privacidade.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "ABRA O PAINEL DE PRIVACIDADE",
+          "narration": "O caminho e o período exibido variam conforme a versão do Android. Não confunda a lista de aplicativos instalados com a linha do tempo de acessos.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "ESCOLHA UMA PERMISSÃO SENSÍVEL",
+          "narration": "Toque em câmera, microfone ou localização e percorra a linha do tempo.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "ESCOLHA UMA PERMISSÃO SENSÍVEL",
+          "narration": "Compare o horário de cada acesso com o momento em que você realmente usou o aplicativo. Um acesso recente não prova abuso, mas merece contexto antes de ser ignorado.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "REVEJA O APLICATIVO",
+          "narration": "Abra o item que você não reconhece e confira para que o aplicativo serve.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "REVEJA O APLICATIVO",
+          "narration": "Se a permissão não for necessária, escolha permitir apenas durante o uso, perguntar sempre ou não permitir, conforme as opções oferecidas. Mudanças podem limitar funções legítimas, então teste depois.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "CONFIRME O RESULTADO",
+          "narration": "Volte ao painel e verifique se a configuração foi atualizada.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "CONFIRME O RESULTADO",
+          "narration": "Use normalmente o aplicativo e observe se ele pede acesso novamente com uma explicação coerente. Se o comportamento continuar estranho, atualize, remova ou procure suporte oficial antes de conceder acesso permanente.",
+          "visual_beats": [
+            "presenter_green_dot_alert",
+            "privacy_dashboard_timeline",
+            "permission_change_confirmation"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Revise hoje a linha do tempo de câmera, microfone e localização e ajuste somente os acessos que você consegue justificar.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2027-W01-notificacoes-tela-bloqueio",
+      "source_topic_id": "notificacoes-tela-bloqueio",
+      "title": "Esconda conteúdo sensível da tela bloqueada",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Esconda conteúdo sensível da tela bloqueada",
+          "narration": "Uma mensagem pode revelar código, conversa ou compra sem que ninguém desbloqueie o celular. Ajustar a tela bloqueada reduz essa exposição e ainda mantém o aviso de que existe uma notificação.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "TESTE O QUE APARECE AGORA",
+          "narration": "Bloqueie o aparelho e peça que alguém de confiança envie uma mensagem de teste sem incluir dados reais.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "TESTE O QUE APARECE AGORA",
+          "narration": "Observe se nome, texto e código ficam legíveis. Faça o teste em local privado e apague a mensagem depois.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "ABRA AS OPÇÕES DA TELA BLOQUEADA",
+          "narration": "Em Configurações, entre em Notificações e procure Notificações na tela de bloqueio.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "ABRA AS OPÇÕES DA TELA BLOQUEADA",
+          "narration": "Os nomes variam entre fabricantes. Identifique a opção de mostrar conteúdo sensível, ocultar conteúdo ou exibir apenas ícones.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "ESCOLHA O NÍVEL ADEQUADO",
+          "narration": "Desative a exibição de conteúdo sensível ou selecione o modo que oculta detalhes até o desbloqueio.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "ESCOLHA O NÍVEL ADEQUADO",
+          "narration": "Se o sistema permitir ajustes por aplicativo, priorize mensagens, bancos, e-mail e autenticadores. Não desligue alertas importantes sem entender a consequência.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "REPITA O TESTE",
+          "narration": "Bloqueie novamente o celular e envie outra mensagem de teste.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "REPITA O TESTE",
+          "narration": "Confirme que o aviso aparece sem expor o conteúdo. Revise também relógios conectados e telas externas, porque eles podem ter configurações próprias de pré-visualização.",
+          "visual_beats": [
+            "lockscreen_message_exposure",
+            "sensitive_content_toggle",
+            "redacted_notification_result"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Faça agora o teste antes e depois e deixe códigos e mensagens protegidos até o desbloqueio.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    },
+    {
+      "id": "2027-W01-verificacao-play-protect",
+      "source_topic_id": "verificacao-play-protect",
+      "title": "Confira se o Play Protect está verificando seus apps",
+      "visual_identity": "CGI FEMALE BROWN HAIR BLACK-PINK HOODIE NEON STUDIO",
+      "format": "HYBRID CGI KEYFRAMES + ANIMATED TOPIC-SPECIFIC PHONE UI",
+      "narration": "pt-BR neural voice",
+      "target_duration_s": [
+        75,
+        105
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "hook",
+          "heading": "Confira se o Play Protect está verificando seus apps",
+          "narration": "O Android pode analisar aplicativos em busca de comportamento nocivo, inclusive alguns instalados fora da loja. Vale conferir se a verificação está ativa e entender o resultado, sem confiar em aplicativos que prometem limpeza milagrosa.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 2,
+          "role": "demonstration",
+          "heading": "ABRA O PLAY PROTECT",
+          "narration": "Na Play Store, toque na foto do perfil e abra Play Protect.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 3,
+          "role": "consequence",
+          "heading": "ABRA O PLAY PROTECT",
+          "narration": "Observe a data da última verificação e os aplicativos analisados. Um resultado sem alertas descreve aquela checagem; não transforma qualquer download futuro em seguro.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 4,
+          "role": "demonstration",
+          "heading": "MANTENHA A VERIFICAÇÃO ATIVA",
+          "narration": "Abra as configurações do Play Protect e confirme a opção de verificar aplicativos.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 5,
+          "role": "consequence",
+          "heading": "MANTENHA A VERIFICAÇÃO ATIVA",
+          "narration": "O recurso costuma vir ativado e o Google recomenda mantê-lo assim. Evite desativar a proteção para instalar um aplicativo que está sendo bloqueado.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 6,
+          "role": "demonstration",
+          "heading": "ANALISE O ALERTA ANTES DE AGIR",
+          "narration": "Se aparecer um aviso, leia qual aplicativo foi identificado e a ação sugerida.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 7,
+          "role": "consequence",
+          "heading": "ANALISE O ALERTA ANTES DE AGIR",
+          "narration": "Não procure versões alternativas em links enviados por desconhecidos. Atualize ou remova o aplicativo pelo caminho oficial e preserve capturas do alerta se precisar de suporte.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 8,
+          "role": "demonstration",
+          "heading": "REVISE A ORIGEM DOS APLICATIVOS",
+          "narration": "Prefira a loja oficial e verifique desenvolvedor, avaliações e permissões antes de instalar.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 9,
+          "role": "consequence",
+          "heading": "REVISE A ORIGEM DOS APLICATIVOS",
+          "narration": "O Play Protect também pode examinar aplicativos de outras fontes, mas isso não elimina o risco. Remova arquivos de instalação que você não precisa mais.",
+          "visual_beats": [
+            "suspicious_app_prompt",
+            "play_protect_scan_animation",
+            "scan_result_and_action"
+          ],
+          "max_visual_beat_s": 3.5
+        },
+        {
+          "scene": 10,
+          "role": "cta",
+          "heading": "PRÓXIMO PASSO",
+          "narration": "Abra o Play Protect, confira a última verificação e mantenha a análise de aplicativos ativada.",
+          "visual_beats": [
+            "presenter_resolution",
+            "phone_confirmation",
+            "presenter_cta"
+          ],
+          "max_visual_beat_s": 3.5
+        }
+      ],
+      "approved": false,
+      "scheduled": false,
+      "published": false
+    }
+  ]
+}

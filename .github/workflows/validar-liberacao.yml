@@ -12,6 +12,8 @@ on:
       - 'scripts/rehearse_w52_release.py'
       - 'scripts/validate_review_packet.py'
       - 'scripts/plan_hybrid_week.py'
+      - 'topics.json'
+      - 'public/planning/2027-W01.json'
       - 'scripts/plan_release_slots.py'
       - 'scripts/preflight_metricool_submission.py'
       - 'public/approvals/**'
@@ -40,6 +42,8 @@ jobs:
           python scripts/validate_metricool_handoff.py --self-test
           python scripts/build_metricool_handoff.py --self-test
           python scripts/plan_hybrid_week.py --self-test
+          python scripts/plan_hybrid_week.py --week 2027-W01 --output /tmp/2027-W01.json > /dev/null
+          diff -u public/planning/2027-W01.json /tmp/2027-W01.json
           python scripts/plan_release_slots.py --self-test
           python scripts/preflight_metricool_submission.py --self-test
           python scripts/validate_review_packet.py --week 2026-W52
