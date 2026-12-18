@@ -765,7 +765,7 @@
       "https://support.google.com/android/answer/9079661?hl=pt-BR"
     ],
     "visual_direction": [
-      "lockscreen_message_exposure",
+      "presenter_lockscreen_alert",
       "notification_privacy_setting",
       "redacted_notification_transition",
       "wearable_preview_check"
@@ -798,7 +798,7 @@
       "https://support.google.com/android/answer/2812853?hl=pt-BR"
     ],
     "visual_direction": [
-      "suspicious_app_prompt",
+      "presenter_app_scan_alert",
       "play_protect_scan_animation",
       "warning_action_sheet",
       "clean_scan_confirmation"

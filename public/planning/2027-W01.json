@@ -299,7 +299,7 @@
           "heading": "Esconda conteúdo sensível da tela bloqueada",
           "narration": "Uma mensagem pode revelar código, conversa ou compra sem que ninguém desbloqueie o celular. Ajustar a tela bloqueada reduz essa exposição e ainda mantém o aviso de que existe uma notificação.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -311,7 +311,7 @@
           "heading": "TESTE O QUE APARECE AGORA",
           "narration": "Bloqueie o aparelho e peça que alguém de confiança envie uma mensagem de teste sem incluir dados reais.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -323,7 +323,7 @@
           "heading": "TESTE O QUE APARECE AGORA",
           "narration": "Observe se nome, texto e código ficam legíveis. Faça o teste em local privado e apague a mensagem depois.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -335,7 +335,7 @@
           "heading": "ABRA AS OPÇÕES DA TELA BLOQUEADA",
           "narration": "Em Configurações, entre em Notificações e procure Notificações na tela de bloqueio.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -347,7 +347,7 @@
           "heading": "ABRA AS OPÇÕES DA TELA BLOQUEADA",
           "narration": "Os nomes variam entre fabricantes. Identifique a opção de mostrar conteúdo sensível, ocultar conteúdo ou exibir apenas ícones.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -359,7 +359,7 @@
           "heading": "ESCOLHA O NÍVEL ADEQUADO",
           "narration": "Desative a exibição de conteúdo sensível ou selecione o modo que oculta detalhes até o desbloqueio.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -371,7 +371,7 @@
           "heading": "ESCOLHA O NÍVEL ADEQUADO",
           "narration": "Se o sistema permitir ajustes por aplicativo, priorize mensagens, bancos, e-mail e autenticadores. Não desligue alertas importantes sem entender a consequência.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -383,7 +383,7 @@
           "heading": "REPITA O TESTE",
           "narration": "Bloqueie novamente o celular e envie outra mensagem de teste.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -395,7 +395,7 @@
           "heading": "REPITA O TESTE",
           "narration": "Confirme que o aviso aparece sem expor o conteúdo. Revise também relógios conectados e telas externas, porque eles podem ter configurações próprias de pré-visualização.",
           "visual_beats": [
-            "lockscreen_message_exposure",
+            "presenter_lockscreen_alert",
             "sensitive_content_toggle",
             "redacted_notification_result"
           ],
@@ -436,7 +436,7 @@
           "heading": "Confira se o Play Protect está verificando seus apps",
           "narration": "O Android pode analisar aplicativos em busca de comportamento nocivo, inclusive alguns instalados fora da loja. Vale conferir se a verificação está ativa e entender o resultado, sem confiar em aplicativos que prometem limpeza milagrosa.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],
@@ -448,7 +448,7 @@
           "heading": "ABRA O PLAY PROTECT",
           "narration": "Na Play Store, toque na foto do perfil e abra Play Protect.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],
@@ -460,7 +460,7 @@
           "heading": "ABRA O PLAY PROTECT",
           "narration": "Observe a data da última verificação e os aplicativos analisados. Um resultado sem alertas descreve aquela checagem; não transforma qualquer download futuro em seguro.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],
@@ -472,7 +472,7 @@
           "heading": "MANTENHA A VERIFICAÇÃO ATIVA",
           "narration": "Abra as configurações do Play Protect e confirme a opção de verificar aplicativos.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],
@@ -484,7 +484,7 @@
           "heading": "MANTENHA A VERIFICAÇÃO ATIVA",
           "narration": "O recurso costuma vir ativado e o Google recomenda mantê-lo assim. Evite desativar a proteção para instalar um aplicativo que está sendo bloqueado.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],
@@ -496,7 +496,7 @@
           "heading": "ANALISE O ALERTA ANTES DE AGIR",
           "narration": "Se aparecer um aviso, leia qual aplicativo foi identificado e a ação sugerida.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],
@@ -508,7 +508,7 @@
           "heading": "ANALISE O ALERTA ANTES DE AGIR",
           "narration": "Não procure versões alternativas em links enviados por desconhecidos. Atualize ou remova o aplicativo pelo caminho oficial e preserve capturas do alerta se precisar de suporte.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],
@@ -520,7 +520,7 @@
           "heading": "REVISE A ORIGEM DOS APLICATIVOS",
           "narration": "Prefira a loja oficial e verifique desenvolvedor, avaliações e permissões antes de instalar.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],
@@ -532,7 +532,7 @@
           "heading": "REVISE A ORIGEM DOS APLICATIVOS",
           "narration": "O Play Protect também pode examinar aplicativos de outras fontes, mas isso não elimina o risco. Remova arquivos de instalação que você não precisa mais.",
           "visual_beats": [
-            "suspicious_app_prompt",
+            "presenter_app_scan_alert",
             "play_protect_scan_animation",
             "scan_result_and_action"
           ],

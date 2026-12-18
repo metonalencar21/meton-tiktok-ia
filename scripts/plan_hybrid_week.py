@@ -85,10 +85,10 @@ def visual_kind(topic_id, heading, index):
             "presenter_green_dot_alert", "privacy_dashboard_timeline",
             "permission_change_confirmation"),
         "notificacoes-tela-bloqueio": (
-            "lockscreen_message_exposure", "sensitive_content_toggle",
+            "presenter_lockscreen_alert", "sensitive_content_toggle",
             "redacted_notification_result"),
         "verificacao-play-protect": (
-            "suspicious_app_prompt", "play_protect_scan_animation",
+            "presenter_app_scan_alert", "play_protect_scan_animation",
             "scan_result_and_action"),
     }
     if topic_id in specific:
