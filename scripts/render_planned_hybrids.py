@@ -603,6 +603,108 @@ def video_call_ui(draw, t, safe=False):
     pulse(draw, x + width // 2, y + 535, t, GREEN if safe else RED)
 
 
+def theft_protection_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 52), "PROTEÇÃO CONTRA ROUBO", 18)
+    rows = (
+        ("DETECÇÃO DE ROUBO", True),
+        ("BLOQUEIO OFF-LINE", True),
+        ("BLOQUEIO REMOTO", safe),
+    )
+    for index, (label, enabled) in enumerate(rows):
+        yy = y + 125 + index * 105
+        rr(draw, (x + 32, yy, x + width - 32, yy + 79), 15,
+           (30, 39, 77), GREEN if enabled else (90, 99, 133), 2)
+        text(draw, (x + 50, yy + 19), label, 14,
+             GREEN if enabled else WHITE)
+        tx = x + width - 105
+        rr(draw, (tx, yy + 21, tx + 58, yy + 53), 16,
+           GREEN if enabled else (76, 82, 112))
+        knob_x = tx + (31 if enabled else 3)
+        draw.ellipse((knob_x, yy + 24, knob_x + 26, yy + 50),
+                     fill=WHITE)
+    rr(draw, (x + 32, y + 465, x + width - 32, y + 535), 14,
+       (24, 58, 76), GREEN if safe else CYAN, 3)
+    text(draw, (x + 52, y + 489),
+         "CELULAR BLOQUEADO" if safe else "RECURSOS PREPARADOS",
+         15, GREEN if safe else CYAN)
+    pulse(draw, x + width - 63, y + 500, t,
+          GREEN if safe else CYAN)
+
+
+def privacy_dashboard_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 52), "PAINEL DE PRIVACIDADE", 18)
+    labels = (("CÂMERA", PINK), ("MICROFONE", CYAN),
+              ("LOCALIZAÇÃO", YELLOW))
+    for index, (label, color) in enumerate(labels):
+        yy = y + 125 + index * 106
+        rr(draw, (x + 30, yy, x + width - 30, yy + 80), 14,
+           (28, 37, 76), color, 2)
+        text(draw, (x + 48, yy + 17), label, 14, color)
+        line_x = x + 185
+        draw.line((line_x, yy + 49, x + width - 55, yy + 49),
+                  fill=(82, 94, 141), width=4)
+        marker = line_x + int((width - 270) *
+                              ((math.sin(t * 1.4 + index) + 1) / 2))
+        draw.ellipse((marker - 8, yy + 41, marker + 8, yy + 57),
+                     fill=GREEN if safe else color)
+    rr(draw, (x + 30, y + 469, x + width - 30, y + 540), 14,
+       (24, 58, 76), GREEN if safe else RED, 3)
+    text(draw, (x + 49, y + 493),
+         "ACESSO AJUSTADO" if safe else "REVISE O HORÁRIO",
+         16, GREEN if safe else YELLOW)
+
+
+def lockscreen_notification_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 48), "TELA BLOQUEADA", 18)
+    text(draw, (x + 143, y + 103), "18:42", 40, WHITE)
+    cards = ("BANCO", "MENSAGENS", "E-MAIL")
+    for index, label in enumerate(cards):
+        yy = y + 190 + index * 91
+        rr(draw, (x + 30, yy, x + width - 30, yy + 66), 14,
+           (33, 42, 80), GREEN if safe else PINK, 2)
+        text(draw, (x + 50, yy + 11), label, 13,
+             GREEN if safe else CYAN)
+        detail = "CONTEÚDO OCULTO" if safe else (
+            "CÓDIGO 482901" if index == 0 else "MENSAGEM VISÍVEL")
+        text(draw, (x + 50, yy + 35), detail, 14,
+             GREEN if safe else YELLOW)
+    rr(draw, (x + 30, y + 497, x + width - 30, y + 548), 13,
+       (23, 58, 75), GREEN if safe else RED, 3)
+    text(draw, (x + 57, y + 514),
+         "PROTEGIDO ATÉ DESBLOQUEAR" if safe else "DADOS EXPOSTOS",
+         14, GREEN if safe else RED)
+
+
+def play_protect_ui(draw, t, safe=False):
+    x, y, width, _ = phone(draw)
+    text(draw, (x + 35, y + 50), "GOOGLE PLAY PROTECT", 18)
+    cx, cy, radius = x + width // 2, y + 220, 92
+    draw.ellipse((cx - radius, cy - radius, cx + radius, cy + radius),
+                 outline=(64, 77, 126), width=12)
+    progress = 1.0 if safe else (t * .18) % 1.0
+    for step in range(max(1, int(progress * 24))):
+        angle = -math.pi / 2 + step / 24 * 2 * math.pi
+        px = cx + int(radius * math.cos(angle))
+        py = cy + int(radius * math.sin(angle))
+        draw.ellipse((px - 6, py - 6, px + 6, py + 6),
+                     fill=GREEN if safe else CYAN)
+    text(draw, (cx - 34, cy - 20), "✓" if safe else "…", 44,
+         GREEN if safe else CYAN)
+    rr(draw, (x + 32, y + 355, x + width - 32, y + 430), 15,
+       (30, 39, 77), GREEN if safe else YELLOW, 3)
+    text(draw, (x + 54, y + 379),
+         "NENHUM APP NOCIVO" if safe else "VERIFICANDO APLICATIVOS",
+         14, GREEN if safe else YELLOW)
+    rr(draw, (x + 32, y + 462, x + width - 32, y + 535), 15,
+       (24, 58, 76), GREEN if safe else RED, 3)
+    text(draw, (x + 54, y + 486),
+         "PROTEÇÃO ATIVA" if safe else "ALERTA EM ANÁLISE",
+         15, GREEN if safe else RED)
+
+
 def topic_ui(draw, t, topic_id, heading, safe=False):
     heading = heading.upper()
     if topic_id == "aplicativos-falsos":
@@ -648,6 +750,14 @@ def topic_ui(draw, t, topic_id, heading, safe=False):
         live_location_ui(draw, t, safe)
     elif topic_id == "android-antigo-venda":
         phone_sale_ui(draw, t, safe)
+    elif topic_id == "protecao-roubo-android":
+        theft_protection_ui(draw, t, safe)
+    elif topic_id == "painel-privacidade-android":
+        privacy_dashboard_ui(draw, t, safe)
+    elif topic_id == "notificacoes-tela-bloqueio":
+        lockscreen_notification_ui(draw, t, safe)
+    elif topic_id == "verificacao-play-protect":
+        play_protect_ui(draw, t, safe)
     else:
         generic_result(draw, heading, safe)
 
@@ -719,9 +829,16 @@ def frame(global_t, durations, bounds, episode):
             text(draw, (48, 615 + line_index * 27), line, 18,
                  YELLOW if line_index == 0 else WHITE)
         pulse(draw, 477, 688, global_t, GREEN if beat == 2 else PINK)
-    elif kind in ("gallery_action", "account_action", "payment_check"):
+    elif kind in (
+            "gallery_action", "account_action", "payment_check",
+            "theft_protection_toggles", "privacy_dashboard_timeline",
+            "lockscreen_message_exposure", "sensitive_content_toggle",
+            "suspicious_app_prompt", "play_protect_scan_animation"):
         topic_ui(draw, global_t, topic_id, scene["heading"], False)
-    elif kind in ("protected_file", "security_result", "device_result"):
+    elif kind in (
+            "protected_file", "security_result", "device_result",
+            "remote_lock_confirmation", "permission_change_confirmation",
+            "redacted_notification_result", "scan_result_and_action"):
         topic_ui(draw, global_t, topic_id, scene["heading"], True)
     elif kind in ("phone_demonstration",):
         # Keep generic plan beats tied to the episode. A call screen belongs
