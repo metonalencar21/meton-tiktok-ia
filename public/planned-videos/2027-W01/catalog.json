@@ -1,7 +1,7 @@
 {
   "week": "2027-W01",
   "source_plan": "public/planning/2027-W01.json",
-  "source_plan_sha256": "5c81ab5803351296493d3d4150bda04e37672a062c48bbbbf915676dd99a843c",
+  "source_plan_sha256": "877d0a44e5d77476b8beaf54fbb34e8418db513360c5755b4e33b185fa7c3c55",
   "status": "review_only_not_release_candidate",
   "approved": false,
   "scheduled": false,

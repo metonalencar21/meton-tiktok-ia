@@ -1,6 +1,6 @@
 {
   "week": "2027-W01",
-  "generated_utc": "2026-12-18T12:11:15+00:00",
+  "generated_utc": "2026-12-18T12:15:26+00:00",
   "status": "awaiting_explicit_user_approval",
   "approval_scope": "four_complete_videos_as_a_single_visual_format",
   "release_candidate": false,
@@ -14,8 +14,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2027-W01/protecao-roubo-android.mp4",
       "preview": "public/planned-videos/2027-W01/protecao-roubo-android-preview.jpg",
-      "video_sha256": "eafd5a55df9d8544389132c5c633db3fa9a7ae87b3fa266d9882edcaf953dcb0",
-      "video_bytes": 3229705,
+      "video_sha256": "7188e361c11844708c8000116a3db62ebda5d848cda9ab6b7ab83bd0e53bc4b2",
+      "video_bytes": 3230690,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -27,8 +27,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2027-W01/painel-privacidade-android.mp4",
       "preview": "public/planned-videos/2027-W01/painel-privacidade-android-preview.jpg",
-      "video_sha256": "ae65674019f72e1c174f7769854e9883a730910f57480bdbaf421a4052186b9d",
-      "video_bytes": 2723215,
+      "video_sha256": "953086d9e3055233c4be261b8b82e221243efe2d1cead42ee69cbe6825efa39b",
+      "video_bytes": 2723026,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -40,8 +40,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2027-W01/notificacoes-tela-bloqueio.mp4",
       "preview": "public/planned-videos/2027-W01/notificacoes-tela-bloqueio-preview.jpg",
-      "video_sha256": "73d5275ac92210bfb4956e2751ed4e44211f1a607b889f016b669ff9d5541186",
-      "video_bytes": 1882539,
+      "video_sha256": "b85cf658dc03544acaa594f4fb056daf28bd2f13feb9a07e247566159f0d73ff",
+      "video_bytes": 2547183,
       "approved": false,
       "scheduled": false,
       "published": false
@@ -53,8 +53,8 @@
       "format": "720x1280 H264 AAC 30fps",
       "video": "public/planned-videos/2027-W01/verificacao-play-protect.mp4",
       "preview": "public/planned-videos/2027-W01/verificacao-play-protect-preview.jpg",
-      "video_sha256": "465f4fa80de9aa6ce8d2064d02c1a5271ba6cbefc8c908fabec09cc7d2a71a36",
-      "video_bytes": 1968966,
+      "video_sha256": "596f900794befddd13a46ee04c12cea0fb7dd64560cce91244e481e16a6c1055",
+      "video_bytes": 2685697,
       "approved": false,
       "scheduled": false,
       "published": false
